@@ -1,7 +1,12 @@
 **Integrantes:**
 
-Juan Carlos Arias Ramirez (j.arias915@uniandes.edu.co)  - 200327727
-David Paniagua            (de.paniagua@uniandes.edu.co) - 201624459
+Juan Carlos Arias Ramirez 
+j.arias915@uniandes.edu.co
+200327727
+
+David Paniagua 
+de.paniagua@uniandes.edu.co
+201624459
 
 **Repositorio**
 
