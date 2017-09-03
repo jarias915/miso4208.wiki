@@ -41,3 +41,121 @@ Unitarias
 •	Reporte de Analisis de codigo estatico (Codacy)    6
 Sistemas
 •	Android Monkey    5
+
+
+
+
+
+Presupuesto de pruebas
+
+
+Tiempo disponible para pruebas
+
+
+
+Objetivos
+Pruebas funcionales rápidas de ﬂujos completos
+
+
+Niveles y tipos de pruebas:
+
+que
+cuando
+como
+quien
+
+unidad: Las partes de forma aislada
+CUÁNDO: Antes de hacer commit al repositorio; al hacer
+commit al repositorio (con motor de Integración Continua);
+al ﬁnalizar el día  (pruebas de regresión diarias)
+
+
+integracion: Combinación de componentes (sistema de distribución) Varios componentes funcionando
+CUÁNDO: al hacer commit al repositorio (con motor de 
+Integración Continua); al ﬁnalizar el día  (pruebas de
+regresión diarias)
+
+
+sistema: El carro (hardware + software) Funcionalidades del sistema como un todo
+CUÁNDO: modelo clásico (al tener un producto
+terminado); modelo ágil (al ﬁnalizar el día)
+
+
+aceptacion:El carro en condiciones de uso del cliente (viaje Bogotá a Melgar) Funcionalidades del sistema como un todo, en
+ambiente real del usuario
+CUÁNDO: Luego de pruebas de sistemas
+
+
+UNIDAD
+Manual o automática
+Caja negra o blanca
+Funcional, Aserción, Timeout, Excepción 
+
+
+
+SISTEMA
+Funcional, No funcional
+Caja negra, Blanca, Gris
+Manual, Automática 
+
+
+
+ACEPTACIÓN
+Interna (Alfa), Externa (Beta, Usuarios)
+Caja negra, Blanca, Gris
+Manual, Automática 
+
+
+*********************************************
+Infraestructura de pruebas
+(hardware, software, recurso
+humano) 
+
+Ambiente de pruebas: servidores de
+pruebas, granjas de dispositivos 
+Software
+de
+soporte:
+frameworks,
+
+librerías,
+simuladores,
+emuladores
+ 
+Software
+de
+gestión:
+
+motores
+de
+
+integración
+continua,
+gestores
+de
+
+incidencias,
+repositorios
+de
+casos
+de
+
+prueba
+*********************************************
+
+Calendario e integración con
+desarrollo
+
+
+
+SYSTEM TESTING                                    END-2-END TESTING
+Pruebas contra el sistema completo            Pruebas contra el sistema completo
+Pruebas de funcionalidades                     Pruebas de ﬂujos (ej., login > ……>logout)
+Manuales o automáticas                            Manuales o automáticas
+
+
+
+
+
+
+
