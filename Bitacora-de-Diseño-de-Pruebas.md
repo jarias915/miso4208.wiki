@@ -1,5 +1,18 @@
 Bitacora de Diseño de Pruebas
 
+
+
+UNDER CONSTRUCTION
+
+
+
+
+
+
+
+
+
+
 Semana 1
 
 Añadimos a la página del curso los proyectos que vamos a utilizar para los proyectos.
