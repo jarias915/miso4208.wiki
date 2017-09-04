@@ -1,7 +1,16 @@
 Estrategia de Pruebas
 
+
+
+UNDER CONSTRUCTION
+
+
+
+
+
+
 Roles
-Este documento define al equipo de pruebas como los dos integrantes del grupo Felipe Martínez y Juan Hernández.
+Este documento define al equipo de pruebas como los dos integrantes del grupo: David y Juan Carlos.
 Presupuesto
 Tiempo de Tester
 Tiempo ejecución
@@ -23,7 +32,7 @@ Test Backlog
 https://trello.com/b/9mror9sE/backlog
 
 Tipos de Pruebas
-App1: Habitica (Web)
+App1: Prestashop(Web)
 Unitarias
 •	Ejecucion de pruebas unitarias     2
 •	Reporte de Analisis de codigo estatico    3
@@ -31,12 +40,12 @@ Sistema
 •	Manuales - (Exploratoria Smoke)???  1
 •	Monkey - Reaper (UI)    4   Gremlins
 •	Intentar Un script selenium
-App2: GNU Cash (Android)
+App2: Runner UP (Android)
 Unitarias
 •	Reporte de Analisis de codigo estatico (Codacy)    6
 Sistemas
 •	Android Monkey   5
-App3: Habitica (Android)
+App3: MyExpenses (Android)
 Unitarias
 •	Reporte de Analisis de codigo estatico (Codacy)    6
 Sistemas
