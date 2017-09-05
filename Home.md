@@ -8,11 +8,11 @@ David Paniagua
 de.paniagua@uniandes.edu.co
 201624459
 
-**Repositorio**
+## **Repositorio**
 
 https://github.com/jarias915/miso4208
 
-**Aplicaciones**
+## **Aplicaciones**
 
 **Web:**
 
