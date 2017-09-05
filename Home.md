@@ -1,4 +1,4 @@
-**Integrantes:**
+## **Integrantes:**
 
 Juan Carlos Arias Ramirez 
 j.arias915@uniandes.edu.co
