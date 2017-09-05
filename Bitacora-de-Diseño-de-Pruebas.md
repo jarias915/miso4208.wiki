@@ -1,4 +1,4 @@
-**Bitacora de Diseño de Pruebas**
+## **Bitacora de Diseño de Pruebas**
 
 **Semana 1**
 
