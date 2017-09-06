@@ -33,11 +33,9 @@ Para cada sprint de pruebas vamos a analizar las herramientas que hemos visto en
 
 **Medidas y métricas de pruebas**
 
--Métricas relacionadas con los defectos.
-
--Efectividad de la prueba.
-
--Métricas en el proceso.
+* Métricas relacionadas con los defectos.
+* Efectividad de la prueba.
+* Métricas en el proceso.
 
 
 **Administración de la configuración**
@@ -45,13 +43,13 @@ Para cada sprint de pruebas vamos a analizar las herramientas que hemos visto en
 La administración de la configuración de las pruebas se llevara a cabo usando Github.
 
 
-Plan de pruebas
-Sprint 1
-Objetivo del sprint
-•	Contextualizar al equipo de pruebas acerca de las características de las aplicaciones a probar
-•	Usar las herramientas vistas en clase para entender las capacidades de la aplicación en relación con desempeño, PWA y accesibilidad.
-Test Backlog
-https://trello.com/b/9mror9sE/backlog
+**Plan de pruebas**
+
+**Sprint 1**
+
+**Objetivo**
+
+En esta fase se comienza el proceso de conocimiento de las aplicaciones y de manera general el funcionamiento de las mismas para poder entender el contexto bajo el cual se deben de hacer las pruebas. Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas.
 
 Tipos de Pruebas
 App1: Prestashop(Web)
