@@ -43,7 +43,7 @@ Para cada sprint de pruebas vamos a analizar las herramientas que hemos visto en
 La administración de la configuración de las pruebas se llevara a cabo usando Github.
 
 
-**Plan de pruebas**
+## **Plan de pruebas**
 
 **Sprint 1**
 
@@ -51,15 +51,21 @@ La administración de la configuración de las pruebas se llevara a cabo usando 
 
 En esta fase se comienza el proceso de conocimiento de las aplicaciones y de manera general el funcionamiento de las mismas para poder entender el contexto bajo el cual se deben de hacer las pruebas. Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas.
 
-Tipos de Pruebas
-App1: Prestashop(Web)
+**Tipos de Pruebas**
+***
+
+
+Aplicacion Web: Prestashop
+
 Unitarias
-•	Ejecucion de pruebas unitarias     2
-•	Reporte de Analisis de codigo estatico    3
+Ejecucion de pruebas unitarias     2
+Reporte de Analisis de codigo estatico    3
+
 Sistema
-•	Manuales - (Exploratoria Smoke)???  1
-•	Monkey - Reaper (UI)    4   Gremlins
-•	Intentar Un script selenium
+Manuales - (Exploratoria Smoke)???  1
+Monkey - Reaper (UI)    4   Gremlins
+Intentar Un script selenium
+
 App2: Runner UP (Android)
 Unitarias
 •	Reporte de Analisis de codigo estatico (Codacy)    6
