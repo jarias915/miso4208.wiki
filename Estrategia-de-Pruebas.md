@@ -52,32 +52,36 @@ En esta fase se comienza el proceso de conocimiento de las aplicaciones y de man
 
 ### **Tipos de Pruebas**
 
-Aplicacion Web: Prestashop
+_**Aplicacion Web: Prestashop**_
 
 **Pruebas Unitarias**
 
 * Ejecucion de pruebas unitarias
-* Reporte de Analisis de codigo estatico
+* Analisis de codigo estatico
 
 **Pruebas de Sistema**
 
 * Manuales
 
-Aplicacion Android: Runner Up
+_**Aplicacion Android: Runner Up**_
 
-Unitarias
-Reporte de Analisis de codigo estatico (Codacy).
+**Pruebas Unitarias**
 
-Sistemas
-Android Monkey
+* Reporte de Analisis de codigo estatico.
 
-Aplicacion Android: MyExpenses
+**Pruebas de Sistema**
 
-Unitarias
-Reporte de Analisis de codigo estatico (Codacy).
+* Android Monkey.
 
-Sistemas
-Android Monkey
+_**Aplicacion Android: MyExpenses**_
+
+**Pruebas Unitarias**
+
+* Reporte de Analisis de codigo estatico.
+
+**Pruebas de Sistema**
+
+* Android Monkey.
 
 
 
