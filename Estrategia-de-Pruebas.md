@@ -11,12 +11,7 @@ El equipo de pruebas esta conformado por los integrantes del grupo: David y Juan
 El presupuesto lo medimos por las horas que cada uno de los integrantes le va a dedicar a la ejecucion de las pruebas.
 
 
-**Tiempo de Tester**
-
-Cada uno dedicara alrededor de 4 horas de tiempo para cada sprint de pruebas.
-
-
-**Tiempo ejecución**
+**Tiempo de Tester y de Ejecucion**
 
 Cada uno dedicara alrededor de 4 horas de tiempo para cada sprint de pruebas.
 
@@ -51,31 +46,34 @@ La administración de la configuración de las pruebas se llevara a cabo usando 
 
 En esta fase se comienza el proceso de conocimiento de las aplicaciones y de manera general el funcionamiento de las mismas para poder entender el contexto bajo el cual se deben de hacer las pruebas. Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas.
 
-**Tipos de Pruebas**
-***
 
+**Tipos de Pruebas**
 
 Aplicacion Web: Prestashop
 
-Unitarias
-Ejecucion de pruebas unitarias     2
-Reporte de Analisis de codigo estatico    3
+Pruebas Unitarias
+Ejecucion de pruebas unitarias
+Reporte de Analisis de codigo estatico
 
-Sistema
-Manuales - (Exploratoria Smoke)???  1
-Monkey - Reaper (UI)    4   Gremlins
-Intentar Un script selenium
+Pruebas de Sistema
+Manuales
 
-App2: Runner UP (Android)
+Aplicacion Android: Runner Up
+
 Unitarias
-•	Reporte de Analisis de codigo estatico (Codacy)    6
+Reporte de Analisis de codigo estatico (Codacy).
+
 Sistemas
-•	Android Monkey   5
-App3: MyExpenses (Android)
+Android Monkey
+
+Aplicacion Android: MyExpenses
+
 Unitarias
-•	Reporte de Analisis de codigo estatico (Codacy)    6
+Reporte de Analisis de codigo estatico (Codacy).
+
 Sistemas
-•	Android Monkey    5
+Android Monkey
+
 
 
 
