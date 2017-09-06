@@ -1,27 +1,29 @@
-Estrategia de Pruebas
+## Estrategia de Pruebas
 
 
+**Roles**
+El equipo de pruebas esta conformado por los integrantes del grupo: David y Juan Carlos.
 
-UNDER CONSTRUCTION
+**Presupuesto**
+El presupuesto lo medimos por las horas que cada uno de los integrantes le va a dedicar a la ejecucion de las pruebas.
 
+**Tiempo de Tester**
+Cada uno dedicara alrededor de 4 horas de tiempo para cada sprint de pruebas.
 
+**Tiempo ejecución**
+Cada uno dedicara alrededor de 4 horas de tiempo para cada sprint de pruebas.
 
+**Entregables**
+Para cada sprint de pruebas se generara el reporte correspondiente en la Wiki y en esta misma se incluiran los scripts necesarios que se usaron en las respectivas pruebas.
 
+**Herramientas de automatización de pruebas**
+Para cada sprint de pruebas vamos a analizar las herramientas que hemos visto en los talleres y evaluaremos la posibilidad de aplicarlas al conjunto de pruebas o determinaremos si es necesario optar por pruebas manuales.
 
-
-Roles
-Este documento define al equipo de pruebas como los dos integrantes del grupo: David y Juan Carlos.
-Presupuesto
-Tiempo de Tester
-Tiempo ejecución
-Entregables
-Los documentos entregables están enmarcados en los reportes generados por las herramientas usadas a través del curso de pruebas automáticas de software.
-Herramientas de automatización de pruebas
-En las herramientas de automatización de pruebas podemos encontrar gulp para la administración y ejecución de tareas de js para correr herramientas como Lighthouse, Nigthwatch, entre otras.
-Medidas y métricas de pruebas
+**Medidas y métricas de pruebas**
 Actualmente las métricas para aplicaciones web giran en torno al desempeño de la página, la compatibilidad con aplicaciones web progresivas y accesibilidad.
-Administración de la configuración
-La administración de la configuración del proyecto se va a llevar bajo un sistema de control de versiones distribuido llamado Git, a su vez para la estrategia de ramificación usaremos Git Flow.
+
+**Administración de la configuración**
+La administración de la configuración de las pruebas se llevara a cabo usando Github.
 
 Plan de pruebas
 Sprint 1
