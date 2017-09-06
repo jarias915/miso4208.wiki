@@ -87,80 +87,21 @@ _**Aplicacion Android: MyExpenses**_
 # **Terminologia**
 
 
-**Pruebas de unidad**
+## **Pruebas de unidad**
 * Las partes de forma aislada.
 * Cuando: Antes de hacer commit al repositorio; al hacer commit al repositorio (con motor de Integración Continua); al ﬁnalizar el día  (pruebas de regresión diarias).
 
 
-**Pruebas de integracion**
+## **Pruebas de integracion**
 * Combinación de componentes, varios componentes funcionando.
 * Cuando: Al hacer commit al repositorio (con motor de Integración Continua); al ﬁnalizar el día  (pruebas de regresión diarias).
 
 
-**Pruebas de sistema**
+## **Pruebas de sistema**
 * El sistema (hardware + software), funcionalidades del sistema como un todo.
 * Cuando: Modelo clásico (al tener un producto terminado); modelo ágil (al ﬁnalizar el día).
 
 
-**Pruebas de aceptacion**
+## **Pruebas de aceptacion**
 * El sistema en condiciones de uso del cliente, funcionalidades del sistema como un todo, en ambiente real del usuario.
 * Cuando: Luego de pruebas de sistemas.
-
-
-UNIDAD
-Manual o automática
-Caja negra o blanca
-Funcional, Aserción, Timeout, Excepción 
-
-
-
-SISTEMA
-Funcional, No funcional
-Caja negra, Blanca, Gris
-Manual, Automática 
-
-
-
-ACEPTACIÓN
-Interna (Alfa), Externa (Beta, Usuarios)
-Caja negra, Blanca, Gris
-Manual, Automática
-
-
-*********************************************
-Infraestructura de pruebas
-(hardware, software, recurso
-humano) 
-
-Ambiente de pruebas: servidores de
-pruebas, granjas de dispositivos 
-Software
-de
-soporte:
-frameworks,
-
-librerías,
-simuladores,
-emuladores
- 
-Software
-de
-gestión:
-
-motores
-de
-
-integración
-continua,
-gestores
-de
-
-incidencias,
-repositorios
-de
-casos
-de
-
-prueba
-*********************************************
-
