@@ -41,23 +41,27 @@ La administración de la configuración de las pruebas se llevara a cabo usando 
 
 # **Plan de pruebas**
 
-**Sprint 1**
 
-**Objetivo**
+## **Sprint 1**
+
+
+### **Objetivo**
 
 En esta fase se comienza el proceso de conocimiento de las aplicaciones y de manera general el funcionamiento de las mismas para poder entender el contexto bajo el cual se deben de hacer las pruebas. Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas.
 
 
-**Tipos de Pruebas**
+### **Tipos de Pruebas**
 
 Aplicacion Web: Prestashop
 
-Pruebas Unitarias
-Ejecucion de pruebas unitarias
-Reporte de Analisis de codigo estatico
+**Pruebas Unitarias**
 
-Pruebas de Sistema
-Manuales
+* Ejecucion de pruebas unitarias
+* Reporte de Analisis de codigo estatico
+
+**Pruebas de Sistema**
+
+* Manuales
 
 Aplicacion Android: Runner Up
 
