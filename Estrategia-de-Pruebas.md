@@ -47,7 +47,7 @@ La administración de la configuración de las pruebas se llevara a cabo usando 
 
 ### **Objetivo**
 
-En esta fase se comienza el proceso de conocimiento de las aplicaciones y de manera general el funcionamiento de las mismas para poder entender el contexto bajo el cual se deben de hacer las pruebas. Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas.
+En esta fase se comienza el proceso de conocimiento de las aplicaciones y de manera general el funcionamiento de las mismas para poder entender el contexto bajo el cual se deben de hacer las pruebas. Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas. Se van a realizar pruebas funcionales rápidas de ﬂujos completos.
 
 
 ### **Tipos de Pruebas**
@@ -84,48 +84,23 @@ _**Aplicacion Android: MyExpenses**_
 * Android Monkey.
 
 
+# **Terminologia**
 
 
+* Pruebas de unidad: Las partes de forma aislada.
+* Cuando: Antes de hacer commit al repositorio; al hacer commit al repositorio (con motor de Integración Continua); al ﬁnalizar el día  (pruebas de regresión diarias).
 
 
-# Presupuesto de pruebas
+* Pruebas de integracion: Combinación de componentes, varios componentes funcionando.
+* Cuando: Al hacer commit al repositorio (con motor de Integración Continua); al ﬁnalizar el día  (pruebas de regresión diarias).
 
 
-## Tiempo disponible para pruebas
+* Pruebas de sistema: El sistema (hardware + software), funcionalidades del sistema como un todo.
+* Cuando: Modelo clásico (al tener un producto terminado); modelo ágil (al ﬁnalizar el día).
 
 
-
-### Objetivos
-Pruebas funcionales rápidas de ﬂujos completos
-
-
-Niveles y tipos de pruebas:
-
-que
-cuando
-como
-quien
-
-unidad: Las partes de forma aislada
-CUÁNDO: Antes de hacer commit al repositorio; al hacer
-commit al repositorio (con motor de Integración Continua);
-al ﬁnalizar el día  (pruebas de regresión diarias)
-
-
-integracion: Combinación de componentes (sistema de distribución) Varios componentes funcionando
-CUÁNDO: al hacer commit al repositorio (con motor de 
-Integración Continua); al ﬁnalizar el día  (pruebas de
-regresión diarias)
-
-
-sistema: El carro (hardware + software) Funcionalidades del sistema como un todo
-CUÁNDO: modelo clásico (al tener un producto
-terminado); modelo ágil (al ﬁnalizar el día)
-
-
-aceptacion:El carro en condiciones de uso del cliente (viaje Bogotá a Melgar) Funcionalidades del sistema como un todo, en
-ambiente real del usuario
-CUÁNDO: Luego de pruebas de sistemas
+* Pruebas de aceptacion: El sistema en condiciones de uso del cliente, funcionalidades del sistema como un todo, en ambiente real del usuario.
+* Cuando: Luego de pruebas de sistemas.
 
 
 UNIDAD
@@ -145,7 +120,7 @@ Manual, Automática
 ACEPTACIÓN
 Interna (Alfa), Externa (Beta, Usuarios)
 Caja negra, Blanca, Gris
-Manual, Automática 
+Manual, Automática
 
 
 *********************************************
@@ -184,20 +159,4 @@ de
 
 prueba
 *********************************************
-
-Calendario e integración con
-desarrollo
-
-
-
-SYSTEM TESTING                                    END-2-END TESTING
-Pruebas contra el sistema completo            Pruebas contra el sistema completo
-Pruebas de funcionalidades                     Pruebas de ﬂujos (ej., login > ……>logout)
-Manuales o automáticas                            Manuales o automáticas
-
-
-
-
-
-
 
