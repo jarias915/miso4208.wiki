@@ -79,14 +79,14 @@ Android Monkey
 
 
 
-Presupuesto de pruebas
+# Presupuesto de pruebas
 
 
-Tiempo disponible para pruebas
+## Tiempo disponible para pruebas
 
 
 
-Objetivos
+### Objetivos
 Pruebas funcionales rápidas de ﬂujos completos
 
 
