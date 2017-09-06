@@ -43,7 +43,7 @@ Para cada sprint de pruebas vamos a analizar las herramientas que hemos visto en
 La administración de la configuración de las pruebas se llevara a cabo usando Github.
 
 
-## **Plan de pruebas**
+**Plan de pruebas**
 
 **Sprint 1**
 
