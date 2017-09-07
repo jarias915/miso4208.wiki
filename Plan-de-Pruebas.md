@@ -11,7 +11,7 @@ En esta fase se comienza el proceso de conocimiento de las aplicaciones y de man
 
 ### **Tipos de Pruebas**
 
-_**Aplicacion Web: Prestashop**_
+### _**Aplicacion Web: Prestashop**_
 
 **Pruebas Unitarias**
 
@@ -22,7 +22,7 @@ _**Aplicacion Web: Prestashop**_
 
 * Manuales
 
-_**Aplicacion Android: Runner Up**_
+### _**Aplicacion Android: Runner Up**_
 
 **Pruebas Unitarias**
 
@@ -32,7 +32,7 @@ _**Aplicacion Android: Runner Up**_
 
 * Android Monkey.
 
-_**Aplicacion Android: MyExpenses**_
+### _**Aplicacion Android: MyExpenses**_
 
 **Pruebas Unitarias**
 
