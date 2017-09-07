@@ -46,6 +46,25 @@ Source Code: https://github.com/mtotschnig/MyExpenses
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg)
 
 
+
+
+
+
+
+
+Monkey Logs:
+
+[Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(1).txt)
+
+[Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(2).txt)
+
+[Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(3).txt)
+
+[Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
+
+
+
+
 **App Android 2:**
 
 RunnerUp
