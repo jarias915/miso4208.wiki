@@ -64,31 +64,48 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg)
 
 
+Para la ejecucion del Monkey se utilizaron los siguientes comandos:
+
+
+- adb shell monkey -p org.totschnig.myexpenses -v 1000 --ignore-crashes > MyExpensesLog(1).txt
+- adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(2).txt
+- adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(3).txt
+
+
+Para generar 1000 gestos, con un tiempo de espera entre cada evento de 500ms:
+
+
+- adb shell monkey -p org.totschnig.myexpenses --throttle 500 -v 1000 > MyExpensesLog(4).txt
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg)
+
+
+El Monkey ejecutandose y realizando acciones aleatorias:
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/08%20MyExpenses%20APK%20Monkey%20Running.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/08%20MyExpenses%20APK%20Monkey%20Running.jpg)
 
 
+Para las ejecuciones que se hicieron del Monkey, ninguna reflejo ningun error en la APP.
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg)
 
 
+Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 
 
+[MyExpenses Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(1).txt)
 
 
+[MyExpenses Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(2).txt)
 
 
-Monkey Logs:
+[MyExpenses Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(3).txt)
 
-[Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(1).txt)
 
-[Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(2).txt)
-
-[Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(3).txt)
-
-[Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
-
+[MyExpenses Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
 
 
 
