@@ -43,16 +43,22 @@ Los resultados quedan en la ventana de "Inspection Results", como se muestra en 
 
 Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
 
+
 - Copiar el APK en el folder "C:...\AppData\Local\Android\sdk\platform-tools".
 - Ejecutar el emulador de android.
 - Ejecutar el comando "adb install -r org.totschnig.myexpenses_292.apk".
 
+
 **Nota:** Para el APK se utilizo la ultima version disponible, Version 2.8.0.1 (292) - Added on Sep 1, 2017.
+
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg)
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/05%20MyExpenses%20APK%20Install%202.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/05%20MyExpenses%20APK%20Install%202.jpg)
+
+
+En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion manifest se encuentra el nombre del paquete el cual es el que se utiliza en la ejecucion del comando adb para la instalacion del APK en el emulador.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg)
