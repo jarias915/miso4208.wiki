@@ -74,10 +74,43 @@ Website: https://github.com/jonasoreland/runnerup/blob/HEAD/README.md
 Source Code: https://github.com/jonasoreland/runnerup/
 
 
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/01%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/01%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results.jpg)
 
 
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/02%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/02%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg)
 
 
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/03%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/03%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/05%20APK%20Install%20on%20emulator.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/05%20APK%20Install%20on%20emulator.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/06%20APK%20Access%20Device%20Location.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/06%20APK%20Access%20Device%20Location.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/08%20APK%20Monkey%20Run%20Crash%20RunnerLog(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/08%20APK%20Monkey%20Run%20Crash%20RunnerLog(1).jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/09%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20Trace.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/09%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20Trace.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/10%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20App%20Stopped.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/10%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20App%20Stopped.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/11%20APK%20Monkey%20Run%20Crash%20RunnerLog(2).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/11%20APK%20Monkey%20Run%20Crash%20RunnerLog(2).jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/12%20APK%20Monkey%20Run%20Command.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/12%20APK%20Monkey%20Run%20Command.jpg)
+
+
+![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/13%20APK%20Monkey%20Running(2).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/13%20APK%20Monkey%20Running(2).jpg)
 
 
 Monkey Logs:
