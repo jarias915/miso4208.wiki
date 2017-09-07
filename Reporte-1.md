@@ -17,18 +17,23 @@ Website: http://www.myexpenses.mobi
 
 Source Code: https://github.com/mtotschnig/MyExpenses
 
+**Herramientas**
+
+Se utilizo el Android Studio IDE para las revisiones de codigo estatico y para la ejecucion del Monkey.
+
+**Reporte de Analisis de Codigo Estatico**
+
+Para ejecutar este reporte se debe clonar el repositorio del link "Source Code" y despues de tenerlo en la maquina local se debe abrir el proyecto con Android Studio, al abrir el proyecto las dependencias se actualizaran automaticamente.
+
 Para el analisis de codigo estatico se utilizo la herramienta Lint de Android Studio:
 
-Click on Analyze > Inspect Code...
+- Click on Analyze > Inspect Code...
 
 Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
 
-
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg)
 
-
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg)
-
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
 
