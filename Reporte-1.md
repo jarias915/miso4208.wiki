@@ -9,13 +9,13 @@ http://www.prestashop.com/
 
 source code: https://github.com/PrestaShop/PrestaShop.git
 
-### **App Android 1:**
-
-MyExpenses     
+### **App Android 1: MyExpenses**
 
 Website: http://www.myexpenses.mobi
 
 Source Code: https://github.com/mtotschnig/MyExpenses
+
+APK: https://f-droid.org/packages/org.totschnig.myexpenses/
 
 **Herramientas**
 
@@ -31,12 +31,23 @@ Para el analisis de codigo estatico se utilizo la herramienta Lint de Android St
 
 Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
 
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg)
+
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg)
 
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
 
+
+Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
+
+- Copiar el APK en el folder "C:...\AppData\Local\Android\sdk\platform-tools".
+- Ejecutar el emulador de android.
+- Ejecutar el comando "adb install -r org.runnerup_14000057.apk".
+
+**Nota:** Para el APK se utilizo la ultima version disponible, Version 2.8.0.1 (292) - Added on Sep 1, 2017.
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg)
 
