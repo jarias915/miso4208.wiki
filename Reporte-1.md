@@ -19,7 +19,7 @@ APK: https://f-droid.org/packages/org.totschnig.myexpenses/
 
 **Herramientas**
 
-Se utilizo el Android Studio IDE para las revisiones de codigo estatico y para la ejecucion del Monkey.
+Se utilizo el Android Studio IDE para las revisiones de codigo estatico y para la ejecucion del Monkey. Se uso ambiente Windows 10 Pro.
 
 **Reporte de Analisis de Codigo Estatico**
 
