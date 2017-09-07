@@ -1,3 +1,27 @@
-Reporte 1
+**# Reporte 1**
 
-Inlcuir presentacion de las aplicaciones moviles y descripcion de lo que hacen.
+
+## **Aplicaciones**
+
+**Web:**
+
+http://www.prestashop.com/
+
+source code: https://github.com/PrestaShop/PrestaShop.git
+
+**Android 1:**
+
+MyExpenses     
+
+Website: http://www.myexpenses.mobi
+
+Source Code: https://github.com/mtotschnig/MyExpenses
+
+**Android 2:**
+
+RunnerUp
+
+Website: https://github.com/jonasoreland/runnerup/blob/HEAD/README.md
+
+Source Code: https://github.com/jonasoreland/runnerup/
+
