@@ -9,7 +9,7 @@ http://www.prestashop.com/
 
 source code: https://github.com/PrestaShop/PrestaShop.git
 
-**Android 1:**
+**App Android 1:**
 
 MyExpenses     
 
@@ -17,7 +17,7 @@ Website: http://www.myexpenses.mobi
 
 Source Code: https://github.com/mtotschnig/MyExpenses
 
-**Android 2:**
+**App Android 2:**
 
 RunnerUp
 
