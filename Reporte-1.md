@@ -73,3 +73,18 @@ Website: https://github.com/jonasoreland/runnerup/blob/HEAD/README.md
 
 Source Code: https://github.com/jonasoreland/runnerup/
 
+
+
+
+
+
+
+
+Monkey Logs:
+
+[Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(1).txt)
+
+[Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(2).txt)
+
+[Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(3).txt)
+
