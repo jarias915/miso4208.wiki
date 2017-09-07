@@ -171,29 +171,58 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg)
 
 
+Para la ejecucion del Monkey se utilizaron los siguientes comandos:
+
+
+- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(1).txt
+- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(2).txt
+- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(3).txt
+
+
+El Monkey detecto errores en su ejecucion.
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/08%20APK%20Monkey%20Run%20Crash%20RunnerLog(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/08%20APK%20Monkey%20Run%20Crash%20RunnerLog(1).jpg)
+
+
+El Monkey detecto errores en su ejecucion.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/09%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20Trace.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/09%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20Trace.jpg)
 
 
+La ejecucion del Monkey hizo que la aplicacion se dejara de ejecutar correctamente.
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/10%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20App%20Stopped.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/10%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20App%20Stopped.jpg)
+
+
+La ejecucion del Monkey hizo que la aplicacion se dejara de ejecutar correctamente.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/11%20APK%20Monkey%20Run%20Crash%20RunnerLog(2).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/11%20APK%20Monkey%20Run%20Crash%20RunnerLog(2).jpg)
 
 
+Se volvio a ejecutar el Monkey.
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/12%20APK%20Monkey%20Run%20Command.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/12%20APK%20Monkey%20Run%20Command.jpg)
+
+
+El Monkey ejecutando acciones sobre la APP.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/13%20APK%20Monkey%20Running(2).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/13%20APK%20Monkey%20Running(2).jpg)
 
 
-Monkey Logs:
+Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 
-[Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(1).txt)
 
-[Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(2).txt)
+[RunnerUp Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(1).txt)
 
-[Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(3).txt)
+
+[RunnerUp Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(2).txt)
+
+
+[RunnerUp Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(3).txt)
 
