@@ -63,6 +63,9 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg)
 
 
+**Reporte de Ejecucion de Monkey**
+
+
 Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 
@@ -169,6 +172,9 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg)
+
+
+**Reporte de Ejecucion de Monkey**
 
 
 Para la ejecucion del Monkey se utilizaron los siguientes comandos:
