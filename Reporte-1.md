@@ -1,6 +1,5 @@
 # **Reporte 1**
 
-
 ## **Aplicaciones**
 
 ### **Web:**
@@ -108,14 +107,27 @@ Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 [MyExpenses Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
 
 
-
-### **App Android 2:**
-
-RunnerUp
+### **App Android 2: RunnerUp**
 
 Website: https://github.com/jonasoreland/runnerup/blob/HEAD/README.md
 
 Source Code: https://github.com/jonasoreland/runnerup/
+
+APK: https://f-droid.org/packages/org.runnerup/
+
+**Herramientas**
+
+Se utilizo el Android Studio IDE para las revisiones de codigo estatico y para la ejecucion del Monkey. Se uso ambiente Windows 10 Pro.
+
+**Reporte de Analisis de Codigo Estatico**
+
+Para ejecutar este reporte se debe clonar el repositorio del link "Source Code" y despues de tenerlo en la maquina local se debe abrir el proyecto con Android Studio, al abrir el proyecto las dependencias se actualizaran automaticamente.
+
+Para el analisis de codigo estatico se utilizo la herramienta Lint de Android Studio:
+
+- Click on Analyze > Inspect Code...
+
+Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/01%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/01%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results.jpg)
@@ -127,13 +139,33 @@ Source Code: https://github.com/jonasoreland/runnerup/
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/03%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/03%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
 
 
+Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
+
+
+- Copiar el APK en el folder "C:...\AppData\Local\Android\sdk\platform-tools".
+- Ejecutar el emulador de android.
+- Ejecutar el comando "adb install -r org.runnerup_14000057.apk".
+
+
+**Nota:** Para el APK se utilizo la ultima version disponible, Version 1.57 (14000057) - Added on May 29, 2017.
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg)
+
+
+La APP queda instalada en el emulador de Android.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/05%20APK%20Install%20on%20emulator.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/05%20APK%20Install%20on%20emulator.jpg)
 
 
+La APP necesita los permisos para poder acceder a la ubicacion del dispositivo.
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/06%20APK%20Access%20Device%20Location.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/06%20APK%20Access%20Device%20Location.jpg)
+
+
+En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion manifest se encuentra el nombre del paquete el cual es el que se utiliza en la ejecucion del comando adb para la instalacion del APK en el emulador.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg)
