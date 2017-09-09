@@ -2,7 +2,7 @@
 
 ## **Semana 1**
 
-En esta semana definimos las aplicaciones en las cuales ibamos a trabajar (AUTs), se creo el repositorio en Github y se dieron los accesos para poder colaborar en el proyecto.
+En esta semana definimos las aplicaciones en las cuales íbamos a trabajar (AUTs), se creo el repositorio en Github y se dieron los accesos para poder colaborar en el proyecto. Estas aplicaciones se encuentran registradas en el home de la wiki para poderlas identificar más fácilmente.
 
 ## **Semana 2**
 
