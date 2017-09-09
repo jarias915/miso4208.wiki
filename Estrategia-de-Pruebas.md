@@ -4,11 +4,10 @@
 ## **Roles**
 
 El equipo de pruebas esta conformado por los integrantes del grupo: 
-***
+
 David Ernesto Paniagua
-***
+
 Juan Carlos Arias
-***
 
 ***
 
