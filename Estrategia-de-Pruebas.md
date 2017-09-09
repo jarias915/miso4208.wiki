@@ -3,7 +3,9 @@
 
 ## **Roles**
 
-El equipo de pruebas esta conformado por los integrantes del grupo: David y Juan Carlos.
+El equipo de pruebas esta conformado por los integrantes del grupo: 
+|David Ernesto Paniagua|
+|Juan Carlos Arias|
 
 
 ## **Presupuesto**
