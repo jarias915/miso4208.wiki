@@ -4,8 +4,10 @@
 ## **Roles**
 
 El equipo de pruebas esta conformado por los integrantes del grupo: 
-|David Ernesto Paniagua|
-|Juan Carlos Arias|
+David Ernesto Paniagua
+Juan Carlos Arias
+
+***
 
 
 ## **Presupuesto**
@@ -38,3 +40,5 @@ Para cada sprint de pruebas vamos a analizar las herramientas que hemos visto en
 ## **Administración de la configuración**
 
 La administración de la configuración de las pruebas se llevara a cabo usando Github.
+
+***
