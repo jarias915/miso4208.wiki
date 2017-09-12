@@ -2,7 +2,7 @@
 
 ## **Aplicaciones**
 
-### **Web:**
+### **Web: PRESTASHOP 1.7**
 
 http://www.prestashop.com/
 
