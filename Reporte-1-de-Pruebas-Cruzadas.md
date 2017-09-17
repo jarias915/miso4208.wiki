@@ -193,6 +193,7 @@ Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 - adb shell monkey -p org.gnucash.android -v 1000 > GnucashLog(3).txt
 - adb shell monkey -p org.gnucash.android -v 10000 > GnucashLog(4).txt
 - adb shell monkey -s 7784512 -p org.gnucash.android -v 10000 > GnucashLog(5).txt
+- adb shell monkey -p org.gnucash.android -v 500000 > GnucashLog(6).txt
 
 
 El Monkey detecto errores en su ejecucion.
