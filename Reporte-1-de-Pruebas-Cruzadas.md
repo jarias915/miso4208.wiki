@@ -45,7 +45,7 @@ Los resultados quedan en la ventana de "Inspection Results", como se muestra en 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/02%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/02%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Details.jpg)
 
 
-https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/03%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Probable%20bugs.jpg
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/03%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Probable%20bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/03%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Probable%20bugs.jpg)
 
 
 Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
