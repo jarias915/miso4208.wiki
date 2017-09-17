@@ -77,7 +77,7 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 
-- adb shell monkey -p org.totschnig.myexpenses -v 1000 --ignore-crashes > MyExpensesLog(1).txt
+- adb shell monkey -p com.habitrpg.android.habitica -v 1000 --ignore-crashes > HabiticaLog(1).txt
 - adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(2).txt
 - adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(3).txt
 
