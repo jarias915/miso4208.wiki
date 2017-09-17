@@ -78,14 +78,14 @@ Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 
 - adb shell monkey -p com.habitrpg.android.habitica -v 1000 --ignore-crashes > HabiticaLog(1).txt
-- adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(2).txt
-- adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(3).txt
+- adb shell monkey -p com.habitrpg.android.habitica -v 1000 > HabiticaLog(2).txt
+- adb shell monkey -p com.habitrpg.android.habitica -v 10000 > HabiticaLog(3).txt
 
 
-Para generar 1000 gestos, con un tiempo de espera entre cada evento de 500ms:
+Para generar 10000 gestos, con un tiempo de espera entre cada evento de 500ms:
 
 
-- adb shell monkey -p org.totschnig.myexpenses --throttle 500 -v 1000 > MyExpensesLog(4).txt
+- adb shell monkey -p com.habitrpg.android.habitica --throttle 500 -v 10000 > HabiticaLog(4).txt
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg)
