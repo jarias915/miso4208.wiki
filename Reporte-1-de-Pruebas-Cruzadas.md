@@ -16,6 +16,8 @@ Website: https://play.google.com/store/apps/details?id=com.habitrpg.android.habi
 
 Source Code: https://github.com/HabitRPG/habitica-android
 
+APK: https://github.com/HabitRPG/habitica-android/releases
+
 **Herramientas**
 
 Se utilizo el Android Studio IDE para las revisiones de codigo estatico y para la ejecucion del Monkey. Se uso ambiente Windows 10 Pro.
@@ -110,13 +112,13 @@ Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 [MyExpenses Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
 
 
-### **App Android 2: RunnerUp**
+### **App Android 2: GnuCash**
 
-Website: https://github.com/jonasoreland/runnerup/blob/HEAD/README.md
+Website: https://github.com/codinguser/gnucash-android
 
-Source Code: https://github.com/jonasoreland/runnerup/
+Source Code: https://github.com/codinguser/gnucash-android
 
-APK: https://f-droid.org/packages/org.runnerup/
+APK: https://github.com/codinguser/gnucash-android/releases
 
 **Herramientas**
 
