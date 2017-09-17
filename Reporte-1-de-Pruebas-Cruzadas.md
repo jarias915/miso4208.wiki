@@ -155,10 +155,10 @@ Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
 
 - Copiar el APK en el folder "C:...\AppData\Local\Android\sdk\platform-tools".
 - Ejecutar el emulador de android.
-- Ejecutar el comando "adb install -r org.runnerup_14000057.apk".
+- Ejecutar el comando "adb install -r GnucashAndroid_v2.2.1.apk".
 
 
-**Nota:** Para el APK se utilizo la ultima version disponible, Version 1.57 (14000057) - Added on May 29, 2017.
+**Nota:** Para el APK se utilizo la ultima version disponible, v2.2.1.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg)
