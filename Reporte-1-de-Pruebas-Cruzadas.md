@@ -53,7 +53,7 @@ Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
 
 - Copiar el APK en el folder "C:...\AppData\Local\Android\sdk\platform-tools".
 - Ejecutar el emulador de android.
-- Ejecutar el comando "adb install -r org.totschnig.myexpenses_292.apk".
+- Ejecutar el comando "adb install -r Habitica-prod-release.apk".
 
 
 **Nota:** Para el APK se utilizo la ultima version disponible, Version 1.0.4.
