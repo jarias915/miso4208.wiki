@@ -1,5 +1,11 @@
 # **Reporte 1 de Pruebas Cruzadas**
 
+Para este reporte de pruebas cruzadas trabajamos con las aplicaciones del Grupo 1 conformado por Juan Hernandez y Felipe Martinez.
+
+El repositorio del grupo 1 esta en:
+
+https://github.com/jshernandez15/miso-4208/wiki
+
 ## **Aplicaciones**
 
 ### **Web: PRESTASHOP 1.7**
