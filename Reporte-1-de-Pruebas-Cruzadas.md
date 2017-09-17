@@ -188,9 +188,11 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 
-- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(1).txt
-- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(2).txt
-- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(3).txt
+- adb shell monkey -p org.gnucash.android -v 1000 --ignore-crashes > GnucashLog(1).txt
+- adb shell monkey -p org.gnucash.android -v 1000 --ignore-crashes > GnucashLog(2).txt
+- adb shell monkey -p org.gnucash.android -v 1000 > GnucashLog(3).txt
+- adb shell monkey -p org.gnucash.android -v 10000 > GnucashLog(4).txt
+- adb shell monkey -s 7784512 -p org.gnucash.android -v 10000 > GnucashLog(5).txt
 
 
 El Monkey detecto errores en su ejecucion.
