@@ -39,6 +39,10 @@ Para el analisis de codigo estatico se utilizo la herramienta Lint de Android St
 Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
 
 
+
+
+
+
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg)
 
 
