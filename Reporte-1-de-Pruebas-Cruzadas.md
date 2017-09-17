@@ -10,13 +10,11 @@ source code: https://github.com/PrestaShop/PrestaShop.git
 
 Soporte de pruebas manuales: [Pruebas manuales Prestashop: Creación de productos](https://github.com/jarias915/miso4208/blob/master/Reporte1/Prestashop/pruebas%20manuales%20prestashop%20parte1.pptx)
 
-### **App Android 1: MyExpenses**
+### **App Android 1: Habitica**
 
-Website: http://www.myexpenses.mobi
+Website: https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica&hl=en
 
-Source Code: https://github.com/mtotschnig/MyExpenses
-
-APK: https://f-droid.org/packages/org.totschnig.myexpenses/
+Source Code: https://github.com/HabitRPG/habitica-android
 
 **Herramientas**
 
