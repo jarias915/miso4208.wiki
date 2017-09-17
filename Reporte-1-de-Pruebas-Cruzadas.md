@@ -8,7 +8,7 @@ https://github.com/jshernandez15/miso-4208/wiki
 
 ## **Aplicaciones**
 
-### **Web: PRESTASHOP 1.7**
+### **Web: Habitica Web**
 
 http://www.prestashop.com/
 
@@ -39,17 +39,13 @@ Para el analisis de codigo estatico se utilizo la herramienta Lint de Android St
 Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
 
 
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/01%20Habitica%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/01%20Habitica%20Static%20Code%20Analysis%20Lint%20Results.jpg)
 
 
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/02%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/02%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Details.jpg)
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg)
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg)
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
+https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/03%20Habitica%20Static%20Code%20Analysis%20Lint%20Results%20Probable%20bugs.jpg
 
 
 Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
@@ -63,16 +59,16 @@ Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
 **Nota:** Para el APK se utilizo la ultima version disponible, Version 1.0.4.
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/04%20APK%20Install%20Success.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/04%20APK%20Install%20Success.jpg)
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/05%20MyExpenses%20APK%20Install%202.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/05%20MyExpenses%20APK%20Install%202.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/05%20APK%20Install%20on%20emulator.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/05%20APK%20Install%20on%20emulator.jpg)
 
 
 En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion manifest se encuentra el nombre del paquete el cual es el que se utiliza en la ejecucion del comando adb para la instalacion del APK en el emulador.
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/06%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/06%20APK%20Monkey%20Run%20Package%20Name.jpg)
 
 
 **Reporte de Ejecucion de Monkey**
@@ -92,34 +88,34 @@ Para generar 10000 gestos, con un tiempo de espera entre cada evento de 500ms:
 - adb shell monkey -p com.habitrpg.android.habitica --throttle 500 -v 10000 > HabiticaLog(4).txt
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg)
+Las ejecuciones de los Monkeys 3 y 4 generaron errores en la aplicacion (java.lang.IllegalArgumentException), los logs de los Monkeys se encuentran mas abajo con sus respectivos links:
 
 
-El Monkey ejecutandose y realizando acciones aleatorias:
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/07%20APK%20Monkey%20Run%20Crash%20Log%203.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/07%20APK%20Monkey%20Run%20Crash%20Log%203.jpg)
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/08%20MyExpenses%20APK%20Monkey%20Running.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/08%20MyExpenses%20APK%20Monkey%20Running.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/09%20APK%20Monkey%20Run%20Crash%20Trace%20and%20Seed%20Log%204.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/09%20APK%20Monkey%20Run%20Crash%20Trace%20and%20Seed%20Log%204.jpg)
 
 
-Para las ejecuciones que se hicieron del Monkey, ninguna reflejo ningun error en la APP.
+La app para su ejecucion debido a las ejecuciones del Monkey:
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/08%20APK%20Monkey%20Run%20Crash%20Log%204.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Images/08%20APK%20Monkey%20Run%20Crash%20Log%204.jpg)
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 
 
-[MyExpenses Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(1).txt)
+[Habitica Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Monkey%20Logs/HabiticaLog(1).txt)
 
 
-[MyExpenses Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(2).txt)
+[Habitica Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Monkey%20Logs/HabiticaLog(2).txt)
 
 
-[MyExpenses Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(3).txt)
+[Habitica Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Monkey%20Logs/HabiticaLog(3).txt)
 
 
-[MyExpenses Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
+[Habitica Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Habitica/Monkey%20Logs/HabiticaLog(4).txt)
 
 
 ### **App Android 2: GnuCash**
