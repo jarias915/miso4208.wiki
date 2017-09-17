@@ -141,13 +141,13 @@ Para el analisis de codigo estatico se utilizo la herramienta Lint de Android St
 Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/01%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/01%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/01%20Gnucash%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/01%20Gnucash%20Static%20Code%20Analysis%20Lint%20Results.jpg)
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/02%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/02%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/02%20Gnucash%20Static%20Code%20Analysis%20Lint%20Results%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/02%20Gnucash%20Static%20Code%20Analysis%20Lint%20Results%20Details.jpg)
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/03%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/03%20RunnerUp%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/03%20Gnucash%20Static%20Code%20Analysis%20Lint%20Results%20Probable%20bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/03%20Gnucash%20Static%20Code%20Analysis%20Lint%20Results%20Probable%20bugs.jpg)
 
 
 Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
@@ -161,25 +161,19 @@ Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
 **Nota:** Para el APK se utilizo la ultima version disponible, v2.2.1.
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/04%20APK%20Install%20Success.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/04%20APK%20Install%20Success.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/04%20APK%20Install%20Success.jpg)
 
 
 La APP queda instalada en el emulador de Android.
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/05%20APK%20Install%20on%20emulator.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/05%20APK%20Install%20on%20emulator.jpg)
-
-
-La APP necesita los permisos para poder acceder a la ubicacion del dispositivo.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/06%20APK%20Access%20Device%20Location.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/06%20APK%20Access%20Device%20Location.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/05%20APK%20Install%20on%20emulator.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/05%20APK%20Install%20on%20emulator.jpg)
 
 
 En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion manifest se encuentra el nombre del paquete el cual es el que se utiliza en la ejecucion del comando adb para la instalacion del APK en el emulador.
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/07%20APK%20Monkey%20Run%20Package%20Name.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/06%20APK%20Monkey%20Run%20Package%20Name.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/06%20APK%20Monkey%20Run%20Package%20Name.jpg)
 
 
 **Reporte de Ejecucion de Monkey**
@@ -195,51 +189,40 @@ Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 - adb shell monkey -s 7784512 -p org.gnucash.android -v 10000 > GnucashLog(5).txt
 - adb shell monkey -p org.gnucash.android -v 500000 > GnucashLog(6).txt
 
+*************************************
 
-El Monkey detecto errores en su ejecucion.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/08%20APK%20Monkey%20Run%20Crash%20RunnerLog(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/08%20APK%20Monkey%20Run%20Crash%20RunnerLog(1).jpg)
+Las ejecuciones del Monkey 6 genero errores en la aplicacion (java.lang.IllegalArgumentException), los logs de los Monkeys se encuentran mas abajo con sus respectivos links:
 
 
-El Monkey detecto errores en su ejecucion.
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/08%20APK%20Monkey%20Run%20Crash%20Log%206.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/08%20APK%20Monkey%20Run%20Crash%20Log%206.jpg)
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/09%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20Trace.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/09%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20Trace.jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/09%20APK%20Monkey%20Run%20Crash%20Trace%20and%20Seed%20Log%206.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/09%20APK%20Monkey%20Run%20Crash%20Trace%20and%20Seed%20Log%206.jpg)
 
 
-La ejecucion del Monkey hizo que la aplicacion se dejara de ejecutar correctamente.
+La app para su ejecucion debido a las ejecuciones del Monkey:
 
 
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/10%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20App%20Stopped.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/10%20APK%20Monkey%20Run%20Crash%20RunnerLog(1)%20App%20Stopped.jpg)
-
-
-La ejecucion del Monkey hizo que la aplicacion se dejara de ejecutar correctamente.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/11%20APK%20Monkey%20Run%20Crash%20RunnerLog(2).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/11%20APK%20Monkey%20Run%20Crash%20RunnerLog(2).jpg)
-
-
-Se volvio a ejecutar el Monkey.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/12%20APK%20Monkey%20Run%20Command.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/12%20APK%20Monkey%20Run%20Command.jpg)
-
-
-El Monkey ejecutando acciones sobre la APP.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/13%20APK%20Monkey%20Running(2).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Images/13%20APK%20Monkey%20Running(2).jpg)
+![https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/07%20APK%20Monkey%20App%20Crash%20Log%206.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Images/07%20APK%20Monkey%20App%20Crash%20Log%206.jpg)
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 
 
-[RunnerUp Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(1).txt)
+[Gnucash Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Monkey%20Logs/GnucashLog(1).txt)
 
 
-[RunnerUp Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(2).txt)
+[Gnucash Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Monkey%20Logs/GnucashLog(2).txt)
 
 
-[RunnerUp Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/RunnerUp/Monkey%20Logs/RunnerUpLog(3).txt)
+[Gnucash Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Monkey%20Logs/GnucashLog(3).txt)
+
+
+[Gnucash Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Monkey%20Logs/GnucashLog(4).txt)
+
+
+[Gnucash Monkey Log 5](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Monkey%20Logs/GnucashLog(5).txt)
+
+
+[Gnucash Monkey Log 6](https://github.com/jarias915/miso4208/blob/master/Reporte1%20Pruebas%20Cruzadas/Gnucash/Monkey%20Logs/GnucashLog(6).txt)
 
