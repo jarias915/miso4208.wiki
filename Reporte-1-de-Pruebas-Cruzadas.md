@@ -56,7 +56,7 @@ Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
 - Ejecutar el comando "adb install -r org.totschnig.myexpenses_292.apk".
 
 
-**Nota:** Para el APK se utilizo la ultima version disponible, Version 2.8.0.1 (292) - Added on Sep 1, 2017.
+**Nota:** Para el APK se utilizo la ultima version disponible, Version 1.0.4.
 
 
 ![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg)
