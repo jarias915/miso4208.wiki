@@ -10,11 +10,7 @@ https://github.com/jshernandez15/miso-4208/wiki
 
 ### **Web: Habitica Web**
 
-http://www.prestashop.com/
-
-source code: https://github.com/PrestaShop/PrestaShop.git
-
-Soporte de pruebas manuales: [Pruebas manuales Prestashop: Creación de productos](https://github.com/jarias915/miso4208/blob/master/Reporte1/Prestashop/pruebas%20manuales%20prestashop%20parte1.pptx)
+Pendiente: David.
 
 ### **App Android 1: Habitica**
 
