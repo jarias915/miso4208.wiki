@@ -10,7 +10,12 @@ https://github.com/jshernandez15/miso-4208/wiki
 
 ### **Web: Habitica Web**
 
-Pendiente: David.
+La ejecución de pruebas cruzadas para esta aplicación web consistió en la elaboración de una prueba automática utilizando  cypress para efectuar crear en repetidas ocasiones, actividades de tipo "tarea diaria" con el fin de identificar el comportamiento de la aplicación con un elevado número de actividades.
+
+Esta prueba se realizó bajo la estrategia de caja gris ya que no se tenía acceso al código fuente de la aplicación, contando únicamente con el código html desplegado en el navegador. Adicionalmente, debido al alto grado de latencia experimentado en el programa (sumado a la latencia inyectada por la máquina virtual) hizo necesario el uso de tiempos de espera en el desarrollo de algunas actividades para evitar que se presentaran mensajes de error de tipo "Falso positivo" por no encontrar el elemento indicado en el desarrollo de la prueba.
+
+La conclusión de la ejecución de esta prueba automática de carga fue satisfactorio ya que la aplicación continuó funcionando a pesar de la cantidad de actividades creadas y desplegadas en la lista de pendientes diarios del usuario.
+
 
 ### **App Android 1: Habitica**
 
