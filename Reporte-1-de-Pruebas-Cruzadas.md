@@ -16,7 +16,9 @@ Esta prueba se realizó bajo la estrategia de caja gris ya que no se tenía acce
 
 La conclusión de la ejecución de esta prueba automática de carga fue satisfactorio ya que la aplicación continuó funcionando a pesar de la cantidad de actividades creadas y desplegadas en la lista de pendientes diarios del usuario.
 
-[Repositorio pruebas](https://github.com/depaniagua/habitica_cypress_Test)
+Se debe tener en cuenta que cypress genera reportes de error al acceder a algunos de los elementos de la página por pertenecer a dominios diferentes de la aplicación principal, sin embargo, esto no es un error de la aplicación sino una consecuencia de la prueba automática en Cypress, por lo cual, no se encuentra reportado como incidencia.
+
+En este link se encuentra el [Repositorio pruebas](https://github.com/depaniagua/habitica_cypress_Test)
 
 ### **App Android 1: Habitica**
 
