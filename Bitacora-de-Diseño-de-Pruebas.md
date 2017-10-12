@@ -14,4 +14,5 @@ Definimos el plan y la estrategia de pruebas.
 
 ## **Semana 4**
 
-En esta semana evaluamos por nuestra cuenta el uso de Monkeys para las pruebas de las aplicaciones moviles. Se configuro el entorno de desarrollo con la ultima version de Android Studio y se hicieron Monkey Tests sobre los APK de las aplicaciones Android.
+En esta semana evaluamos por nuestra cuenta el uso de Monkeys para las pruebas de las aplicaciones moviles. Se configuro el entorno de desarrollo con la ultima versión de Android Studio y se hicieron Monkey Tests sobre los APK de las aplicaciones Android.
+
