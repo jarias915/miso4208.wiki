@@ -282,7 +282,7 @@ A medida de que se van ejecutando las pruebas se van tomando los screen shots de
 El siguiente log es el resultado de esta ejecucion, para poder buscar en estos logs lo relacionado con la app se puede buscar filtrando por el texto "myexpenses":
 
 
-El log a continuacion contiene todos los errores reportados por Firebase de acuerdo a las 4 categorias mencionadas anteriormente. En el se encuentran ocurrencias de la app pero no relacionadas con errores, pero si con las categorias I y W.
+El log a continuacion contiene todos los errores reportados por Firebase de acuerdo a las 4 categorias mencionadas anteriormente. En el se encuentran ocurrencias de la app pero no relacionadas con errores, pero si con las categorias I, W y D.
 
 
 [Reporte de Bugs y Categorias](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/First%20day%20of%20execution/web-build_2017-10-13T16_36_18.747Z_uhk1_hero2lte-23-en_US-portrait_logcat)
