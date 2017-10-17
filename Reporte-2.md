@@ -551,7 +551,7 @@ El log a continuacion contiene todos los errores reportados por Firebase.
 
 El log a continuacion contiene todos los errores reportados por Firebase de acuerdo a las 4 categorias mencionadas anteriormente.
 
-[log](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_logcat)
+[Reporte de Bugs y Categorias](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_logcat)
 
 
 
