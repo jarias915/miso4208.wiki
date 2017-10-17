@@ -234,6 +234,69 @@ Para poder identificar los elementos de la UI de la app se uso el Layout Inspect
 ![Calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/LayoutInspectorNewTransaction1.jpg)
 
 
+**Reporte de Ejecucion de Firebase**
+
+
+Para esta parte se ejecutaron pruebas en la nube con "Firebase Test Lab for Android Robo Test". Robo test analiza la estructura de la UI de la app y despues ejecuta acciones sobre la misma.
+
+
+Se ejecutaron dos sets de pruebas, durante dos dias de acuerdo a la cuota que se podia usar en Firebase, las ejecuciones pasaron correctamente:
+
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/FailedPassedTests.jpg)
+
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/FailedPassedTests1.jpg)
+
+
+**Primer Dia de Ejecucion**
+
+
+Robo test asigna las siguientes categorias a las ocurrencias:
+
+
+* D Debug
+* E Error
+* I Information
+* W Warning
+
+
+Para la ejecucion se crea el mapa de la app:
+
+
+![mapa](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/First%20day%20of%20execution/MyExpenses%20Activity%20Map%20Passed.jpg)
+
+
+En la secciones de Test Issues y Logs se pueden ver los errores generados en las pruebas:
+
+
+![logs](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/First%20day%20of%20execution/MyExpenses%20Log%20Passed.jpg)
+
+
+A medida de que se van ejecutando las pruebas se van tomando los screen shots de las respectivas pantallas de la UI de la app:
+
+
+![screenshots](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/First%20day%20of%20execution/web-build_2017-10-13T16_36_18.747Z_uhk1_hero2lte-23-en_US-portrait_artifacts_3.png)
+
+
+El siguiente log es el resultado de esta ejecucion, para poder buscar en estos logs lo relacionado con la app se puede buscar filtrando por el texto "myexpenses":
+
+
+El log a continuacion contiene todos los errores reportados por Firebase de acuerdo a las 4 categorias mencionadas anteriormente. En el se encuentran ocurrencias de la app pero no relacionadas con errores, pero si con las categorias I y W.
+
+
+[Reporte de Bugs y Categorias](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/First%20day%20of%20execution/web-build_2017-10-13T16_36_18.747Z_uhk1_hero2lte-23-en_US-portrait_logcat)
+
+
+**Segundo Dia de Ejecucion**
+
+
+De nuevo, la ejecucion pasa sin encontrar errores en la app:
+
+
+![segundo dia](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/Second%20day%20of%20execution/PassedTest.jpg)
+
+
 ### **App Android 2: RunnerUp**
 
 
