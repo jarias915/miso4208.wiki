@@ -465,3 +465,33 @@ Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 
 [RunnerUp Monkey Log 14](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUpLog(14).txt)
 
+
+**Reporte de Ejecucion de Calabash**
+
+
+Para la ejecucion de Calabash se ejecutaron los siguientes features:
+
+
+Abrir la app: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/features/01OpenApp.feature)
+
+
+Menu Start: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/features/02Start.feature)
+
+
+Menu Feed: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/features/03Feed.feature)
+
+
+Menu History: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/features/04History.feature)
+
+
+Menu Settings: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/features/05Settings.feature)
+
+
+La ejecucion fue exitosa:
+
+
+![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/CalabashExecution.jpg)
+
+
+Para poder identificar los elementos de la UI de la app tambien se uso el Layout Inspector de Android:
+
