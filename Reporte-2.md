@@ -511,7 +511,7 @@ Se ejecutaron dos sets de pruebas, uno fue fallido y otro paso correctamente:
 **Ejecucion fallida**
 
 
-Robo test asigna los siguientes indicadores a las ocurrencias:
+Robo test asigna las siguientes categorias a las ocurrencias:
 
 
 * D Debug
@@ -541,11 +541,15 @@ A medida de que se van ejecutando las pruebas se van tomando los screen shots de
 ![screens](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/Runner%20Up%20Screenshots.jpg)
 
 
-Los siguientes logs son el resultado de esta ejecucion:
+Los siguientes logs son el resultado de esta ejecucion, para poder buscar en estos logs lo relacionado con la app se puede buscar ya sea filtrando por el texto "runnerup" o mediante el Id del proceso "7189":
 
 
-[log](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_bugreport.txt)
+El log a continuacion contiene todos los errores reportados por Firebase.
 
+[Reporte de Bugs](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_bugreport.txt)
+
+
+El log a continuacion contiene todos los errores reportados por Firebase de acuerdo a las 4 categorias mencionadas anteriormente.
 
 [log](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_logcat)
 
