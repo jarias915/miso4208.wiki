@@ -541,3 +541,13 @@ A medida de que se van ejecutando las pruebas se van tomando los screen shots de
 ![screens](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/Runner%20Up%20Screenshots.jpg)
 
 
+Los siguientes logs son el resultado de esta ejecucion:
+
+
+[log](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_bugreport.txt)
+
+
+[log](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_logcat)
+
+
+
