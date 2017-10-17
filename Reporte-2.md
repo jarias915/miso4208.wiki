@@ -38,31 +38,95 @@ Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 1- adb shell monkey -p org.totschnig.myexpenses -v 10000 --ignore-crashes > MyExpensesLog(1).txt
 
+
 2- adb shell monkey -s 1508070564883 -p org.totschnig.myexpenses -v 10000 --ignore-crashes > MyExpensesLog(2).txt
+
 
 3- adb shell monkey -p org.totschnig.myexpenses -v 100000 --ignore-crashes > MyExpensesLog(3).txt
 
+
 4- adb shell monkey -p org.totschnig.myexpenses -v 5000000 > MyExpensesLog(4).txt
+
 
 5- adb shell monkey --pct-touch 80 -p org.totschnig.myexpenses -vvv 5000 > MyExpensesLog(5).txt
 
+
 6- adb shell monkey --pct-touch 80 --pct-motion 20 -p org.totschnig.myexpenses -vv 10000 > MyExpensesLog(6).txt
+
 
 7- adb shell monkey --pct-trackball 50 --pct-nav 50 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(7).txt
 
+
 8- adb shell monkey --pct-majornav 90 --pct-syskeys 10 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(8).txt
+
 
 9- adb shell monkey --pct-appswitch 80 --pct-anyevent 20 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(9).txt
 
+
 10- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(10).txt
+
 
 11- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(11).txt
 
+
 12- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(12).txt
+
 
 13- adb shell monkey --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p org.totschnig.myexpenses -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 100000 > MyExpensesLog(13).txt
 
 
+Analisis:
+
+
+1 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508070564883.
+
+
+![Monkey 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log1%20Exception.jpg)
+
+
+![Monkey 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log1.jpg)
+
+
+2 se ejecuto con la semilla generado en 1 y se volvio a generar la misma excepcion, con la semilla 1508070564883.
+
+
+3 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508116336823, se genero la misma excepcion de 1 y 2.
+
+
+4 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508047945124, se genero otra excepcion. Este monkey tomo alrededor de 3 horas en ejecucion.
+
+
+![Monkey 4](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log4%20Exception.jpg)
+
+
+5 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508222655315, se genero la misma excepcion de 1, 2 y 3.
+
+
+6 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508016592801, se genero la misma excepcion de 1, 2, 3 y 5.
+
+
+7 se ejecuto y no genero excepcion, termino normalmente.
+
+
+8 se ejecuto y no genero excepcion, termino normalmente.
+
+
+9 se ejecuto y no genero excepcion, termino normalmente.
+
+
+10 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508181151962, se genero la misma excepcion de 1, 2, 3, 5 y 6.
+
+
+11 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508097463847, se genero la misma excepcion de 1, 2, 3, 5, 6 y 10.
+
+
+12 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508157494973, se genero la misma excepcion de 1, 2, 3, 5, 6, 10 y 11.
+
+
+13 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508013835043, se genero la misma excepcion de 1, 2, 3, 5, 6, 10, 11 y 12.
+
+
+Para el 13 las categorias se sacaron del AndroidManifest.xml
 
 
 
