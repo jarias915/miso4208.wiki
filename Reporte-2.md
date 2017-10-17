@@ -224,46 +224,49 @@ APK: https://f-droid.org/packages/org.runnerup/
 Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 
-1- adb shell monkey -p org.totschnig.myexpenses -v 10000 --ignore-crashes > MyExpensesLog(1).txt
+1- adb shell monkey -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(1).txt
 
 
-2- adb shell monkey -s 1508070564883 -p org.totschnig.myexpenses -v 10000 --ignore-crashes > MyExpensesLog(2).txt
+2- adb shell monkey -s 1507989524086 -p org.runnerup -v 1000 --ignore-crashes > RunnerUpLog(2).txt
 
 
-3- adb shell monkey -p org.totschnig.myexpenses -v 100000 --ignore-crashes > MyExpensesLog(3).txt
+3- adb shell monkey -s 1507989524086 -p org.runnerup -v 10000 --ignore-crashes > RunnerUpLog(3).txt
 
 
-4- adb shell monkey -p org.totschnig.myexpenses -v 5000000 > MyExpensesLog(4).txt
+4- adb shell monkey -p org.runnerup -v 10000 --ignore-crashes > RunnerUpLog(4).txt
 
 
-5- adb shell monkey --pct-touch 80 -p org.totschnig.myexpenses -vvv 5000 > MyExpensesLog(5).txt
+5- adb shell monkey -p org.runnerup -v 10000 > RunnerUpLog(5).txt
 
 
-6- adb shell monkey --pct-touch 80 --pct-motion 20 -p org.totschnig.myexpenses -vv 10000 > MyExpensesLog(6).txt
+6- adb shell monkey --pct-touch 80 -p org.runnerup -vvv 5000 > RunnerUpLog(6).txt
 
 
-7- adb shell monkey --pct-trackball 50 --pct-nav 50 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(7).txt
+7- adb shell monkey --pct-touch 80 --pct-motion 20 -p org.runnerup -vv 10000 > RunnerUpLog(7).txt
 
 
-8- adb shell monkey --pct-majornav 90 --pct-syskeys 10 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(8).txt
+8- adb shell monkey --pct-trackball 50 --pct-nav 50 -p org.runnerup -vvv 10000 > RunnerUpLog(8).txt
 
 
-9- adb shell monkey --pct-appswitch 80 --pct-anyevent 20 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(9).txt
+9- adb shell monkey --pct-majornav 90 --pct-syskeys 10 -p org.runnerup -vvv 10000 > RunnerUpLog(9).txt
 
 
-10- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(10).txt
+10- adb shell monkey --pct-appswitch 80 --pct-anyevent 20 -p org.runnerup -vvv 10000 > RunnerUpLog(10).txt
 
 
-11- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(11).txt
+11- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.runnerup -vvv 10000 > RunnerUpLog(11).txt
 
 
-12- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(12).txt
+12- adb shell monkey -s 1508116578599 --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.runnerup -vvv 10000 > RunnerUpLog(12).txt
 
 
-13- adb shell monkey --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p org.totschnig.myexpenses -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 100000 > MyExpensesLog(13).txt
+13- adb shell monkey -s 1508116578599 --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.runnerup -vvv 10000 > RunnerUpLog(13).txt
 
 
-Nota: Para el 13 las categorias se sacaron del AndroidManifest.xml
+14- adb shell monkey --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p org.runnerup -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 100000 > RunnerUpLog(14).txt
+
+
+Nota: Para el 14 las categorias se sacaron del AndroidManifest.xml
 
 
 Nota: Para la ejecucion del monkey se tuvieron en cuenta las diferentes categorias de eventos.
@@ -293,34 +296,16 @@ Nota: Para la ejecucion del monkey se tuvieron en cuenta las diferentes categori
 Analisis:
 
 
-1 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508070564883.
+Se ejecuto el 1 y la app dejo de funcionar, para la ejecucion de los monkeys 2 y 3 se uso la misma semilla del 1 y entonces se volvio a generar la misma excepcion.
 
 
-![Monkey 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log1%20Exception.jpg)
+4 se ejecuto y genero una excepcion pero no era de la app.
 
 
-![Monkey 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log1.jpg)
+5 se ejecuto y no genero excepcion, termino normalmente.
 
 
-[Monkey 1 - Excepcion Android Sutdio](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/Log%201.txt)
-
-
-2 se ejecuto con la semilla generado en 1 y se volvio a generar la misma excepcion, con la semilla 1508070564883.
-
-
-3 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508116336823, se genero la misma excepcion de 1 y 2.
-
-
-4 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508047945124, se genero otra excepcion. Este monkey tomo alrededor de 3 horas en ejecucion.
-
-
-![Monkey 4](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log4%20Exception.jpg)
-
-
-5 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508222655315, se genero la misma excepcion de 1, 2 y 3.
-
-
-6 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508016592801, se genero la misma excepcion de 1, 2, 3 y 5.
+6 se ejecuto y no genero excepcion, termino normalmente.
 
 
 7 se ejecuto y no genero excepcion, termino normalmente.
@@ -332,16 +317,27 @@ Analisis:
 9 se ejecuto y no genero excepcion, termino normalmente.
 
 
-10 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508181151962, se genero la misma excepcion de 1, 2, 3, 5 y 6.
+10 se ejecuto y no genero excepcion, termino normalmente.
 
 
-11 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508097463847, se genero la misma excepcion de 1, 2, 3, 5, 6 y 10.
+11 se ejecuto y genero excepcion, la app dejo de funcionar. dejo la semilla 1508116578599 que se uso en 12 y en 13.
 
 
-12 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508157494973, se genero la misma excepcion de 1, 2, 3, 5, 6, 10 y 11.
+12 ** Monkey aborted due to error. se ejecuto con la semilla de 11 (1508116578599) que genero excepcion, pero ahora se genero un error mucho peor en la app e incluso en la maquina virtual de android, inclusive en 
+este caso se nota que la app se desinstalo de la maquina virtual de Android y toco volver a instalar el apk.
 
 
-13 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508013835043, se genero la misma excepcion de 1, 2, 3, 5, 6, 10, 11 y 12.
+13 ** Monkey aborted due to error. se ejecuto con la semilla de 11 (1508116578599) que genero excepcion, pero ahora se genero un error mucho peor en la app e incluso en la maquina virtual de android, inclusive en 
+este caso se nota que la app se desinstalo de la maquina virtual de Android y toco volver a instalar el apk.
+
+
+11 se volvio a ejecutar pero no se volvio a presentar el error, el monkey se ejecuto normalmente y termino bien sin ninguna excepcion. Se ejecuto con una secuencia nueva.
+
+
+12 y 13 generan un error critico que hace que la VM de Android se reinicie, toco apagar la VM y encenderla de nuevo.
+
+
+14 se ejecuto y genero excepcion, la app dejo de funcionar. dejo la semilla 1508046346616
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
