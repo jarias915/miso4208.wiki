@@ -616,3 +616,5 @@ El log a continuacion contiene todos los errores reportados por Firebase de acue
 [Reporte de Bugs y Categorias](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Passed/web-build_2017-10-11T23_30_20.021Z_rkiz_hammerhead-23-en_US-portrait_logcat)
 
 
+Despues de analizar el log se encuentran occurrencias para la app de acuerdo a las categorias I, D y W.
+
