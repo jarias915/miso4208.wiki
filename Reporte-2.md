@@ -204,13 +204,13 @@ Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 Para la ejecucion de Calabash se ejecutaron los siguientes features:
 
 
-Abrir la app: ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/01OpenApp.feature)
+Abrir la app: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/01OpenApp.feature)
 
 
-Entrar al menu y ver el balance inicial en ceros: ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/02MenuKey.feature)
+Entrar al menu y ver el balance inicial en ceros: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/02MenuKey.feature)
 
 
-Ingresar una nueva cuenta y una nueva transaccion relacionada con esa cuenta: ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/03NewAccountNewTransaction.feature)
+Ingresar una nueva cuenta y una nueva transaccion relacionada con esa cuenta: [calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/03NewAccountNewTransaction.feature)
 
 
 La ejecucion fue exitosa:
