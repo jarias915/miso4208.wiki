@@ -554,4 +554,6 @@ El log a continuacion contiene todos los errores reportados por Firebase de acue
 [Reporte de Bugs y Categorias](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/web-build_2017-10-11T23_30_20.021Z_rkiz_Nexus5X-23-en_US-portrait_logcat)
 
 
+Por ejemplo, en el log de categorias se encontraron algunas de las ocurrencias relacionadas con errores:
 
+|Linea|Mensaje|
