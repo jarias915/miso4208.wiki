@@ -70,16 +70,43 @@ Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 
 
-[MyExpenses Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(1).txt)
+[MyExpenses Monkey Log 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(1).txt)
 
 
-[MyExpenses Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(2).txt)
+[MyExpenses Monkey Log 2](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(2).txt)
 
 
-[MyExpenses Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(3).txt)
+[MyExpenses Monkey Log 3](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(3).txt)
 
 
-[MyExpenses Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Monkey%20Logs/MyExpensesLog(4).txt)
+[MyExpenses Monkey Log 4](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(4).txt)
+
+
+[MyExpenses Monkey Log 5](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(5).txt)
+
+
+[MyExpenses Monkey Log 6](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(6).txt)
+
+
+[MyExpenses Monkey Log 7](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(7).txt)
+
+
+[MyExpenses Monkey Log 8](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(8).txt)
+
+
+[MyExpenses Monkey Log 9](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(9).txt)
+
+
+[MyExpenses Monkey Log 10](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(10).txt)
+
+
+[MyExpenses Monkey Log 11](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(11).txt)
+
+
+[MyExpenses Monkey Log 12](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(12).txt)
+
+
+[MyExpenses Monkey Log 13](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(13).txt)
 
 
 ### **App Android 2: RunnerUp**
