@@ -493,5 +493,5 @@ La ejecucion fue exitosa:
 ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Calabash/CalabashExecution.jpg)
 
 
-Para poder identificar los elementos de la UI de la app tambien se uso el Layout Inspector de Android:
+Para poder identificar los elementos de la UI de la app tambien se uso el Layout Inspector de Android.
 
