@@ -198,6 +198,42 @@ Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
 [MyExpenses Monkey Log 13](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpensesLog(13).txt)
 
 
+**Reporte de Ejecucion de Calabash**
+
+
+Para la ejecucion de Calabash se ejecutaron los siguientes features:
+
+
+Abrir la app: ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/01OpenApp.feature)
+
+
+Entrar al menu y ver el balance inicial en ceros: ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/02MenuKey.feature)
+
+
+Ingresar una nueva cuenta y una nueva transaccion relacionada con esa cuenta: ![calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/features/03NewAccountNewTransaction.feature)
+
+
+La ejecucion fue exitosa:
+
+
+![Calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/CalabashExecution.jpg)
+
+
+Para poder identificar los elementos de la UI de la app se uso el Layout Inspector de Android:
+
+
+![Calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/LayoutInspectorAccounts.jpg)
+
+
+![Calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/LayoutInspectorNewAccount.jpg)
+
+
+![Calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/LayoutInspectorNewTransaction.jpg)
+
+
+![Calabash](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Calabash/LayoutInspectorNewTransaction1.jpg)
+
+
 ### **App Android 2: RunnerUp**
 
 
