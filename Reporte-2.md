@@ -102,7 +102,7 @@ Nota: Para la ejecucion del monkey se tuvieron en cuenta las diferentes categori
 --pct-anyevent <percent> 	Adjust percentage of other types of events. This is a catch-all for all other types of events such as keypresses, other less-used buttons on the device, and so forth.
 
 
-Analisis:
+**Analisis:**
 
 
 1 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508070564883.
@@ -293,7 +293,7 @@ Nota: Para la ejecucion del monkey se tuvieron en cuenta las diferentes categori
 --pct-anyevent <percent> 	Adjust percentage of other types of events. This is a catch-all for all other types of events such as keypresses, other less-used buttons on the device, and so forth.
 
 
-Analisis:
+**Analisis:**
 
 
 Se ejecuto el 1 y la app dejo de funcionar, para la ejecucion de los monkeys 2 y 3 se uso la misma semilla del 1 y entonces se volvio a generar la misma excepcion.
