@@ -75,6 +75,9 @@ Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 13- adb shell monkey --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p org.totschnig.myexpenses -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 100000 > MyExpensesLog(13).txt
 
 
+Nota: Para el 13 las categorias se sacaron del AndroidManifest.xml
+
+
 Analisis:
 
 
@@ -85,6 +88,9 @@ Analisis:
 
 
 ![Monkey 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/MyExpenses%20Stopped%20Monkey%20Log1.jpg)
+
+
+[Monkey 1 - Excepcion Android Sutdio](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Monkey/Log%201.txt)
 
 
 2 se ejecuto con la semilla generado en 1 y se volvio a generar la misma excepcion, con la semilla 1508070564883.
@@ -124,11 +130,6 @@ Analisis:
 
 
 13 se ejecuto y genero una excepcion pero no era de la app, con la semilla 1508013835043, se genero la misma excepcion de 1, 2, 3, 5, 6, 10, 11 y 12.
-
-
-Para el 13 las categorias se sacaron del AndroidManifest.xml
-
-
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
