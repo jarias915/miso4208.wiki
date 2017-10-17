@@ -299,7 +299,22 @@ Analisis:
 Se ejecuto el 1 y la app dejo de funcionar, para la ejecucion de los monkeys 2 y 3 se uso la misma semilla del 1 y entonces se volvio a generar la misma excepcion.
 
 
+![Monkey 1](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log1.jpg)
+
+
+![Monkey Log 1 Exception](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log1%20Exception.jpg)
+
+
+![Monkey 3](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log3.jpg)
+
+
+![Monkey 3](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log3%20Exception.jpg)
+
+
 4 se ejecuto y genero una excepcion pero no era de la app.
+
+
+![Monkey 4](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log4.jpg)
 
 
 5 se ejecuto y no genero excepcion, termino normalmente.
@@ -322,6 +337,11 @@ Se ejecuto el 1 y la app dejo de funcionar, para la ejecucion de los monkeys 2 y
 
 11 se ejecuto y genero excepcion, la app dejo de funcionar. dejo la semilla 1508116578599 que se uso en 12 y en 13.
 
+![Monkey 11](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log11.jpg)
+
+
+![Monkey 11](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log11%20Exception.jpg)
+
 
 12 ** Monkey aborted due to error. se ejecuto con la semilla de 11 (1508116578599) que genero excepcion, pero ahora se genero un error mucho peor en la app e incluso en la maquina virtual de android, inclusive en 
 este caso se nota que la app se desinstalo de la maquina virtual de Android y toco volver a instalar el apk.
@@ -338,6 +358,12 @@ este caso se nota que la app se desinstalo de la maquina virtual de Android y to
 
 
 14 se ejecuto y genero excepcion, la app dejo de funcionar. dejo la semilla 1508046346616
+
+
+![Monkey 14](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log14.jpg)
+
+
+![Monkey 14](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log14%20Exception.jpg)
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
