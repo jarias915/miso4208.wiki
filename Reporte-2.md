@@ -556,4 +556,23 @@ El log a continuacion contiene todos los errores reportados por Firebase de acue
 
 Por ejemplo, en el log de categorias se encontraron algunas de las ocurrencias relacionadas con errores:
 
-|Linea|Mensaje|
+Linea: 3417
+Mensaje: 10-11 19:43:27.579: E/Formatter(7189): guessDefaultUnit: countryCode: US
+
+Linea: 3418
+Mensaje: 10-11 19:43:27.579: E/org.runnerup.view.MainLayout(7189): app-version: 14000057, upgradeState: NEW, km: false
+
+Lineas 3495 - 3506:
+
+10-11 19:43:29.056: E/TrackerComponentCollection(7189): TTS onInit => RESULT_PENDING
+10-11 19:43:29.090: E/TrackerComponentCollection(7189): Elevation onInit => RESULT_OK
+10-11 19:43:29.090: E/TrackerComponentCollection(7189): GPS onInit => RESULT_OK
+10-11 19:43:29.090: E/TrackerComponentCollection(7189): Cadence onInit => RESULT_OK
+10-11 19:43:29.090: E/TrackerComponentCollection(7189): WEAR onInit => RESULT_NOT_SUPPORTED
+10-11 19:43:29.091: E/ActivityThread(7189): Failed to find provider info for com.getpebble.android.provider.basalt
+10-11 19:43:29.091: E/ActivityThread(7189): Failed to find provider info for com.getpebble.android.provider
+10-11 19:43:29.091: E/TrackerComponentCollection(7189): PEBBLE onInit => RESULT_NOT_SUPPORTED
+10-11 19:43:29.091: E/TrackerComponentCollection(7189): HRM onInit => RESULT_UNKNOWN
+10-11 19:43:29.091: E/TrackerComponentCollection(7189): Receiver onInit => RESULT_OK
+10-11 19:43:29.091: E/TrackerComponentCollection(7189): Temperature onInit => RESULT_OK
+10-11 19:43:29.091: E/org.runnerup.tracker.Tracker(7189):  => nextState: CONNECTED
