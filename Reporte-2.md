@@ -1,68 +1,33 @@
 # **Reporte 2**
 
+
 ## **Aplicaciones**
+
 
 ### **Web: PRESTASHOP 1.7**
 
-http://www.prestashop.com/
 
-source code: https://github.com/PrestaShop/PrestaShop.git
+Pendiente David.
 
-Soporte de pruebas manuales: [Pruebas manuales Prestashop: Creación de productos](https://github.com/jarias915/miso4208/blob/master/Reporte1/Prestashop/pruebas%20manuales%20prestashop%20parte1.pptx)
 
 ### **App Android 1: MyExpenses**
 
+
 Website: http://www.myexpenses.mobi
+
 
 Source Code: https://github.com/mtotschnig/MyExpenses
 
+
 APK: https://f-droid.org/packages/org.totschnig.myexpenses/
+
 
 **Herramientas**
 
-Se utilizo el Android Studio IDE para las revisiones de codigo estatico y para la ejecucion del Monkey. Se uso ambiente Windows 10 Pro.
 
-**Reporte de Analisis de Codigo Estatico**
-
-Para ejecutar este reporte se debe clonar el repositorio del link "Source Code" y despues de tenerlo en la maquina local se debe abrir el proyecto con Android Studio, al abrir el proyecto las dependencias se actualizaran automaticamente.
-
-Para el analisis de codigo estatico se utilizo la herramienta Lint de Android Studio:
-
-- Click on Analyze > Inspect Code...
-
-Los resultados quedan en la ventana de "Inspection Results", como se muestra en las imagenes a continuacion.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/01%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results.jpg)
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/02%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Details.jpg)
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/03%20MyExpenses%20Static%20Code%20Analysis%20Lint%20Results%20-%20Probable%20Bugs.jpg)
-
-
-Para la instalacion del APK en la maquina se deben seguir los siguientes pasos:
-
-
-- Copiar el APK en el folder "C:...\AppData\Local\Android\sdk\platform-tools".
-- Ejecutar el emulador de android.
-- Ejecutar el comando "adb install -r org.totschnig.myexpenses_292.apk".
-
-
-**Nota:** Para el APK se utilizo la ultima version disponible, Version 2.8.0.1 (292) - Added on Sep 1, 2017.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/04%20MyExpenses%20APK%20Install%201.jpg)
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/05%20MyExpenses%20APK%20Install%202.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/05%20MyExpenses%20APK%20Install%202.jpg)
-
-
-En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion manifest se encuentra el nombre del paquete el cual es el que se utiliza en la ejecucion del comando adb para la instalacion del APK en el emulador.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/06%20APK%20Monkey%20Run%20Package%20Name%20MyExpenses.jpg)
+* Android Studio IDE para la ejecucion del Monkey y de Calabash.
+* Calabash.
+* Firebase test lab.
 
 
 **Reporte de Ejecucion de Monkey**
@@ -71,30 +36,35 @@ En el proyecto se encuentra el archivo "AndroidManifest.xml", en la seccion mani
 Para la ejecucion del Monkey se utilizaron los siguientes comandos:
 
 
-- adb shell monkey -p org.totschnig.myexpenses -v 1000 --ignore-crashes > MyExpensesLog(1).txt
-- adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(2).txt
-- adb shell monkey -p org.totschnig.myexpenses -v 1000 > MyExpensesLog(3).txt
+1- adb shell monkey -p org.totschnig.myexpenses -v 10000 --ignore-crashes > MyExpensesLog(1).txt
+
+2- adb shell monkey -s 1508070564883 -p org.totschnig.myexpenses -v 10000 --ignore-crashes > MyExpensesLog(2).txt
+
+3- adb shell monkey -p org.totschnig.myexpenses -v 100000 --ignore-crashes > MyExpensesLog(3).txt
+
+4- adb shell monkey -p org.totschnig.myexpenses -v 5000000 > MyExpensesLog(4).txt
+
+5- adb shell monkey --pct-touch 80 -p org.totschnig.myexpenses -vvv 5000 > MyExpensesLog(5).txt
+
+6- adb shell monkey --pct-touch 80 --pct-motion 20 -p org.totschnig.myexpenses -vv 10000 > MyExpensesLog(6).txt
+
+7- adb shell monkey --pct-trackball 50 --pct-nav 50 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(7).txt
+
+8- adb shell monkey --pct-majornav 90 --pct-syskeys 10 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(8).txt
+
+9- adb shell monkey --pct-appswitch 80 --pct-anyevent 20 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(9).txt
+
+10- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(10).txt
+
+11- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(11).txt
+
+12- adb shell monkey --pct-touch 60 --pct-majornav 20 --pct-syskeys 0 --pct-appswitch 20 --pct-anyevent 0 -p org.totschnig.myexpenses -vvv 10000 > MyExpensesLog(12).txt
+
+13- adb shell monkey --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p org.totschnig.myexpenses -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 100000 > MyExpensesLog(13).txt
 
 
-Para generar 1000 gestos, con un tiempo de espera entre cada evento de 500ms:
 
 
-- adb shell monkey -p org.totschnig.myexpenses --throttle 500 -v 1000 > MyExpensesLog(4).txt
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/07%20MyExpenses%20APK%20Monkey%20Running%20Log(1).jpg)
-
-
-El Monkey ejecutandose y realizando acciones aleatorias:
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/08%20MyExpenses%20APK%20Monkey%20Running.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/08%20MyExpenses%20APK%20Monkey%20Running.jpg)
-
-
-Para las ejecuciones que se hicieron del Monkey, ninguna reflejo ningun error en la APP.
-
-
-![https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg](https://github.com/jarias915/miso4208/blob/master/Reporte1/MyExpenses/Images/09%20MyExpenses%20APK%20Monkey%20Running%20Log(3)%20Without%20Ignore%20Crashes.jpg)
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
