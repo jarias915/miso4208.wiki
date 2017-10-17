@@ -603,3 +603,16 @@ Lineas 3495 - 3506:
 
 10-11 19:43:29.091: E/org.runnerup.tracker.Tracker(7189):  => nextState: CONNECTED
 
+
+**Ejecucion exitosa**
+
+
+Para esta ejecucion basicamente se ejecutan los mismos procesos que para la ejecucion fallida, sin embargo, la ejecucion de las pruebas pasa correctamente.
+
+
+El log a continuacion contiene todos los errores reportados por Firebase de acuerdo a las 4 categorias mencionadas anteriormente. Sin embargo, cabe anotar que las ocurrencias de Errores no estan relacionadas con la app.
+
+
+[Reporte de Bugs y Categorias](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Passed/web-build_2017-10-11T23_30_20.021Z_rkiz_hammerhead-23-en_US-portrait_logcat)
+
+
