@@ -311,10 +311,16 @@ Se ejecuto el 1 y la app dejo de funcionar, para la ejecucion de los monkeys 2 y
 ![Monkey 3](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log3%20Exception.jpg)
 
 
+[Monkey 1 Excepcion](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/Log%201.txt)
+
+
 4 se ejecuto y genero una excepcion pero no era de la app.
 
 
 ![Monkey 4](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log4.jpg)
+
+
+[Monkey 4 Excepcion](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/Log%204.txt)
 
 
 5 se ejecuto y no genero excepcion, termino normalmente.
@@ -337,18 +343,28 @@ Se ejecuto el 1 y la app dejo de funcionar, para la ejecucion de los monkeys 2 y
 
 11 se ejecuto y genero excepcion, la app dejo de funcionar. dejo la semilla 1508116578599 que se uso en 12 y en 13.
 
+
 ![Monkey 11](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log11.jpg)
 
 
 ![Monkey 11](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log11%20Exception.jpg)
 
 
+[Monkey 11 Exception](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/Log%2011.txt)
+
+
 12 ** Monkey aborted due to error. se ejecuto con la semilla de 11 (1508116578599) que genero excepcion, pero ahora se genero un error mucho peor en la app e incluso en la maquina virtual de android, inclusive en 
 este caso se nota que la app se desinstalo de la maquina virtual de Android y toco volver a instalar el apk.
 
 
+[Monkey 12 Exception](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/Log%2012.txt)
+
+
 13 ** Monkey aborted due to error. se ejecuto con la semilla de 11 (1508116578599) que genero excepcion, pero ahora se genero un error mucho peor en la app e incluso en la maquina virtual de android, inclusive en 
 este caso se nota que la app se desinstalo de la maquina virtual de Android y toco volver a instalar el apk.
+
+
+[Monkey 13 Exception](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/Log%2013.txt)
 
 
 11 se volvio a ejecutar pero no se volvio a presentar el error, el monkey se ejecuto normalmente y termino bien sin ninguna excepcion. Se ejecuto con una secuencia nueva.
@@ -364,6 +380,9 @@ este caso se nota que la app se desinstalo de la maquina virtual de Android y to
 
 
 ![Monkey 14](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/RunnerUp%20Stopped%20Monkey%20Log14%20Exception.jpg)
+
+
+[Monkey 14 Exception](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Monkey/Log%2014.txt)
 
 
 Los Logs de los Monkeys ejecutados se encuentran en los siguientes links:
