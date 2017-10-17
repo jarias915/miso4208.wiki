@@ -495,3 +495,49 @@ La ejecucion fue exitosa:
 
 Para poder identificar los elementos de la UI de la app tambien se uso el Layout Inspector de Android.
 
+
+**Reporte de Ejecucion de Firebase**
+
+
+Para esta parte se ejecutaron pruebas en la nube con "Firebase Test Lab for Android Robo Test". Robo test analiza la estructura de la UI de la app y despues ejecuta acciones sobre la misma.
+
+
+Se ejecutaron dos sets de pruebas, uno fue fallido y otro paso correctamente:
+
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/FailedPassedTests.jpg)
+
+
+**Ejecucion fallida**
+
+
+Robo test asigna los siguientes indicadores a las ocurrencias:
+
+
+* D Debug
+* E Error
+* I Information
+* W Warning
+
+
+Para la ejecucion se crea el mapa de la app:
+
+
+![mapa](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/Runner%20Up%20Activity%20Map.jpg)
+
+
+En la secciones de Test Issues y Logs se pueden ver los errores generados en las pruebas:
+
+
+![errores](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/Runner%20Up%20Exception.jpg)
+
+
+![logs](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/Runner%20Up%20Firebase%20Error%20Logs.jpg)
+
+
+A medida de que se van ejecutando las pruebas se van tomando los screen shots de las respectivas pantallas de la UI de la app:
+
+
+![screens](https://github.com/jarias915/miso4208/blob/master/Reporte2/RunnerUp/Firebase/Failed/Runner%20Up%20Screenshots.jpg)
+
+
