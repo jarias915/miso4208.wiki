@@ -1,14 +1,17 @@
 # **Reporte 2**
 
+***
 
 ## **Aplicaciones**
 
+***
 
 ### **Web: PRESTASHOP 1.7**
 
 
 Pendiente David.
 
+***
 
 ### **App Android 1: MyExpenses**
 
@@ -296,6 +299,7 @@ De nuevo, la ejecucion pasa sin encontrar errores en la app:
 
 ![segundo dia](https://github.com/jarias915/miso4208/blob/master/Reporte2/MyExpenses/Firebase/Passed/Second%20day%20of%20execution/PassedTest.jpg)
 
+***
 
 ### **App Android 2: RunnerUp**
 
