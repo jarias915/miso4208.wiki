@@ -24,10 +24,10 @@ La pruebas a realizar sobre las tres aplicaciones seleccionadas contemplarán lo
 * Pruebas automáticas: Después de comprender el funcionamiento general de la aplicación, nos enfocaremos en la identificación de defectos de forma automática, para lo cual se utilizarán las herramientas descritas más adelante con el fin de crear scripts y monkeys de pruebas, que nos ayuden a obtener una mayor cobertura del funcionamiento del sistema y una mayor densidad de defectos identificados.
 
 ***
-## **Cronograma
+## **Cronograma**
 Se realizarán pruebas de las aplicaciones seleccionadas en 4 sprints con duración de 4 semanas cada uno. En cada sprint se realizará lo siguiente:
-* Se construirá el diseño del plan de pruebas a realizar a ejecutar
-* Se construirán los componentes necesarios para ejecutar las pruebas, como Scripts, monkeys, rippers, entre otros
+* Se construirá el diseño del plan de pruebas a realizar a ejecutar.
+* Se construirán los componentes necesarios para ejecutar las pruebas, como Scripts, monkeys, rippers, entre otros.
 * Se realizará la ejecución del plan de pruebas diseñado.
 * Se registrarán las evidencias de las pruebas realizadas.
 * Se registrarán los defectos identificados durante la ejecución de las pruebas.
@@ -37,7 +37,7 @@ Se realizarán pruebas de las aplicaciones seleccionadas en 4 sprints con duraci
 
 ## **Entregables**
 
-Para cada sprint de pruebas se generara el reporte correspondiente en la Wiki y en esta misma se incluiran los scripts necesarios que se usaron en las respectivas pruebas.
+Para cada sprint de pruebas se generara el reporte correspondiente en la Wiki y en esta misma se incluiran los scripts necesarios que se usaron en las respectivas pruebas asi como los respectivos logs de ejecucion de pruebas.
 
 ***
 
