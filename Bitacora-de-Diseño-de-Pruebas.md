@@ -16,3 +16,22 @@ Definimos el plan y la estrategia de pruebas.
 
 En esta semana evaluamos por nuestra cuenta el uso de Monkeys para las pruebas de las aplicaciones moviles. Se configuro el entorno de desarrollo con la ultima versión de Android Studio y se hicieron Monkey Tests sobre los APK de las aplicaciones Android.
 
+## **Semana 5**
+
+En esta semana nos dedicamos a las pruebas cruzadas probando las aplicaciones del grupo 1 y trabajamos en el reporte respectivo.
+
+## **Semana 6**
+
+En esta semana vimos BDT con Cucumber y con Calabash, vimos util el uso de Calabash para las pruebas de las apps moviles para probar escenarios positivos de pruebas.
+
+## **Semana 7**
+
+En esta semana vimos diseño de experimentos en clase, por el momento no lo vamos a aplicar en las pruebas que estamos realizando.
+
+## **Semana 8**
+
+En esta semana estuvimos trabajando en los talleres del curso y evaluando su uso para las pruebas de las aplicaciones.
+
+## **Semana 9**
+
+En esta semana estuvimos trabajando en el sprint 2 de pruebas de las aplicaciones.
