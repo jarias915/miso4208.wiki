@@ -2,6 +2,14 @@
 
 ***
 
+## **Presentacion**
+
+La presentacion de este reporte se puede encontrar en el siguiente link:
+
+[Presentacion](https://github.com/jarias915/miso4208/blob/master/Reporte2/MISO4208-Reporte2.pdf)
+
+***
+
 ## **Aplicaciones**
 
 ***
