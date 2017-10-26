@@ -14,13 +14,6 @@ La presentacion de este reporte se puede encontrar en el siguiente link:
 
 ***
 
-### **Web: PRESTASHOP 1.7**
-
-
-Pendiente David.
-
-***
-
 ### **App Android 1: MyExpenses**
 
 
