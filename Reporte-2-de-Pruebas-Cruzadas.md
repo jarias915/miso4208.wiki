@@ -105,9 +105,25 @@ Se hicieron pruebas con Firebase durante 3 dias utilizando toda la cuota disponi
 
 ![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution.jpg)
 
+La ejecucion del primer dia no genero errores:
+
 ![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(1).jpg)
 
+La ejecucion del segundo dia genero errores en los dispositivos siguientes:
+
+* MDPI Phone
+* Pixel
+* HTC
+* Nexus 5
+* Nexus 7
+
 ![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(2).jpg)
+
+La ejecucion del tercer dia genero errores en los dispositivos siguientes:
+
+* Galaxy tab 3
+* Nexus 6P
+* Nexus 5X
 
 ![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(3).jpg)
 
