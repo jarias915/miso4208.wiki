@@ -27,9 +27,49 @@ El link de esta app no funciona por lo que solamente fue posible hacer pruebas d
 
 **Reporte de Ejecucion de Monkey**
 
+El APK fue instalado exitosamente:
+
 ![APK](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/APKInstallSuccess.jpg)
 
+Ejecucion del Monkey:
+
 ![Monkey](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/MonkeyTest.gif)
+
+Para estas pruebas se ejecutaron los siguientes comandos de Monkey, duracion en total de alrededor de 10 horas para la ejecucion de todos ellos:
+
+adb shell monkey -p com.tresastronautas.android.hometap.user -v 1000 > HometapLog(1).txt
+
+adb shell monkey -p com.tresastronautas.android.hometap.user -v 10000 > HometapLog(2).txt
+
+adb shell monkey -p com.tresastronautas.android.hometap.user -v 100000 > HometapLog(3).txt
+
+adb shell monkey -p com.tresastronautas.android.hometap.user -v -s 1509895797313 100000 > HometapLog(4).txt
+
+adb shell monkey -p com.tresastronautas.android.hometap.user -v -s 1509895797313 1000000 > HometapLog(5).txt
+
+adb shell monkey --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p com.tresastronautas.android.hometap.user -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 2000000 > HometapLog(6).txt
+
+adb shell monkey -s 1510021896325 --pct-touch 80 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 0 --pct-anyevent 20 -p com.tresastronautas.android.hometap.user -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 5000000 > HometapLog(7).txt
+
+adb shell monkey --pct-touch 20 --pct-motion 0 --pct-trackball 0 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 --pct-appswitch 60 --pct-anyevent 20 -p com.tresastronautas.android.hometap.user -c android.intent.category.DEFAULT -c android.intent.category.BROWSABLE -c android.intent.category.LAUNCHER -vvv 5000000 > HometapLog(8).txt
+
+Resultados de ejecucion de los Monkeys:
+
+1: Ejecucion OK.
+
+2: Ejecucion OK.
+
+3: Hubo crash en el sistema con la semilla 1509895797313.
+
+4: Se usa la semilla generada anteriormente 1509895797313 pero no se genero error alguno.
+
+5: Se usa la semilla generada anteriormente 1509895797313 pero con 1 millon de eventos a ejecutar por el monkey. Se genero error.
+
+6: Genero error con la semilla 1510021896325.
+
+7: Genero error con la semilla 1510021896325.
+
+8: Genero error con la semilla 1510180398972.
 
 Los logs de los Monkeys se encuentran en los siguientes enlaces:
 
@@ -42,6 +82,22 @@ Los logs de los Monkeys se encuentran en los siguientes enlaces:
 [Monkey 4 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(4).txt)
 
 falta subir 5 6 7 y 8.
+
+Errores encontrados y logs de los errores:
+
+![Error](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/MonkeyExecution4.jpg)
+
+![Error](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/MonkeyExecution5.jpg)
+
+[Traza de Ejecucion del Monkey 3](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/Traza3.txt)
+
+[Traza de ejecucion del Monkey 5](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/Traza5.txt)
+
+[Traza de ejecucion del Monkey 6](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/Traza6.txt)
+
+[Traza de ejecucion del Monkey 7](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/Traza7.txt)
+
+[Traza de ejecucion del Monkey 8](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/Traza8.txt)
 
 **Reporte de Ejecucion de Firebase**
 
