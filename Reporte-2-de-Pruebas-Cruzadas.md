@@ -177,13 +177,13 @@ Process: com.tresastronautas.android.hometap.user
 
 Firebase genera trazas Bugreport y Logcat, a continuacion se encuentran los links de algunas de las trazas generadas durante la ejecucion:
 
-[traza](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionweb-build_2017-11-05T14_27_54.274Z_dyxu_Nexus5-19-en_US-portrait_bugreport.txt)
+[Traza bugreport](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionweb-build_2017-11-05T14_27_54.274Z_dyxu_Nexus5-19-en_US-portrait_bugreport.txt)
 
-[traza](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionweb-build_2017-11-05T14_27_54.274Z_dyxu_Nexus5-19-en_US-portrait_logcat)
+[Traza logcat](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionweb-build_2017-11-05T14_27_54.274Z_dyxu_Nexus5-19-en_US-portrait_logcat)
 
-[traza](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionweb-build_2017-11-04T23_38_43.062Z_1wf8_herolte-24-en_US-portrait_logcat)
+[Traza logcat](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionweb-build_2017-11-04T23_38_43.062Z_1wf8_herolte-24-en_US-portrait_logcat)
 
-[traza](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionweb-build_2017-11-04T23_38_43_AnalysisLogcat.txt)
+[Traza logcat con solo errores de la app Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionweb-build_2017-11-04T23_38_43_AnalysisLogcat.txt)
 
 ### **iOS: Hometap**
 
