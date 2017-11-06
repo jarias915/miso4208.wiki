@@ -147,6 +147,34 @@ En el tab de screenshots se pueden consultar las capturas de pantalla hechas por
 
 ![screen](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionScreenShots.jpg)
 
+En la ejecucion de Firebase se encontraron varios errores en la aplicacion:
+
+Process: com.tresastronautas.android.hometap.user
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues1.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues1-1.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues2.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues3.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues3-1.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues4.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues5.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues6.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues6-1.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues7.jpg)
+
+![issue](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionTestIssues7-1.jpg)
+
 ### **iOS: Hometap**
 
 Estas pruebas no se pudieron realizar ya que no contamos con equipo MAC.
