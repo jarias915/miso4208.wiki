@@ -101,6 +101,15 @@ Errores encontrados y logs de los errores:
 
 **Reporte de Ejecucion de Firebase**
 
+Se hicieron pruebas con Firebase durante 3 dias utilizando toda la cuota disponible para cada dia:
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution.jpg)
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(1).jpg)
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(2).jpg)
+
+![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(3).jpg)
 
 ### **iOS: Hometap**
 
