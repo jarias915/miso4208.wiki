@@ -127,6 +127,26 @@ La ejecucion del tercer dia genero errores en los dispositivos siguientes:
 
 ![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution(3).jpg)
 
+Para las ejecuciones Firebase genera el mapa de actividad de la ejecucion a realizar sobre la UI:
+
+![activity](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionActivityMap.jpg)
+
+![activity](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionActivityMap.jpg)
+
+En el tab de Logs se pueden consultar los logs de errores generados por Firebase:
+
+![logs](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseFailedExecutionLogs.jpg)
+
+![logs](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionLogs.jpg)
+
+En el tab de performance se pueden consultar los datos de procesador y de memoria:
+
+![perf](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionPerformance.jpg)
+
+En el tab de screenshots se pueden consultar las capturas de pantalla hechas por firebase durante la ejecucion de las pruebas:
+
+![screen](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebasePassedExecutionScreenShots.jpg)
+
 ### **iOS: Hometap**
 
 Estas pruebas no se pudieron realizar ya que no contamos con equipo MAC.
