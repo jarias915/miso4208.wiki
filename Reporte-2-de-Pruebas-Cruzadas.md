@@ -27,6 +27,21 @@ El link de esta app no funciona por lo que solamente fue posible hacer pruebas d
 
 **Reporte de Ejecucion de Monkey**
 
+![APK](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/APKInstallSuccess.jpg)
+
+![Monkey](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/MonkeyTest.gif)
+
+Los logs de los Monkeys se encuentran en los siguientes enlaces:
+
+[Monkey 1 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(1).txt)
+
+[Monkey 2 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(2).txt)
+
+[Monkey 3 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(3).txt)
+
+[Monkey 4 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(4).txt)
+
+falta subir 5 6 7 y 8.
 
 **Reporte de Ejecucion de Firebase**
 
