@@ -81,7 +81,13 @@ Los logs de los Monkeys se encuentran en los siguientes enlaces:
 
 [Monkey 4 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(4).txt)
 
-falta subir 5 6 7 y 8.
+[Monkey 5 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(5).txt)
+
+[Monkey 6 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(6).txt)
+
+[Monkey 7 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(7).txt)
+
+[Monkey 8 Hometap](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Monkey/HometapLog(8).txt)
 
 Errores encontrados y logs de los errores:
 
