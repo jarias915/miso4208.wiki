@@ -107,6 +107,8 @@ Errores encontrados y logs de los errores:
 
 **Reporte de Ejecucion de Firebase**
 
+**_Nota: Para poder ver las imagenes a continuacion por favor hacer clic derecho sobre la imagen y despues hacer clic en la opcion de View Image o Ver Imagen._**
+
 Se hicieron pruebas con Firebase durante 3 dias utilizando toda la cuota disponible para cada dia:
 
 ![firebase](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/Hometap/Firebase/FirebaseExecution.jpg)
