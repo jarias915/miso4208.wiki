@@ -102,7 +102,21 @@ Las incidencias identificadas son stopper para el proceso y no permiten continua
 
 ### **Android: Hometap**
 
+Esta es una aplicacion Android que presta un servicio bajo demanda que facilita la reserva de profesionales de la limpieza.
+
 El link de esta app no funciona por lo que solamente fue posible hacer pruebas de Monkey y de Firebase. El apk fue solicitado directamente al grupo para poder hacer las pruebas.
+
+**Estrategia de pruebas:** Se realizaron pruebas de sistema utilizando Monkey con categorias de eventos y ejecucion en la nube mediante Firebase.
+
+**Recursos de Hardware:**
+* 1 Computador lenovo.
+* Procesador Intel Core i5.
+* Memoria 8 GB.
+* Sistema operativo de 64 bits.
+
+**Recursos de software:**
+* Windows 10 Pro.
+* Android Studio.
 
 **Reporte de Ejecucion de Monkey**
 
