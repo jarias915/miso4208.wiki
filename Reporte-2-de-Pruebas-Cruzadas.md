@@ -23,6 +23,7 @@ iOS (Hometap): https://github.com/d-soto11/HomeTap-User-iOS
 LimeSurvey es una aplicación web mediante la cual se pueden construir encuestas personalizadas para que sean contestadas por cualquier persona en general (publica) o por personas seleccionadas mediante su correo electrónico (privadas). Estas encuestas son construidas por un usuario administrador, el cual redacta las preguntas que requiere que sean contestadas y selecciona el tipo de respuesta que la persona encuestada puede utilizar para contestarla.
 
 La aplicación está construida en PHP y utiliza una base de datos MySQL
+
 **Requisitos mínimos del sistema:**
 * Al menos 200 MB de espacio en disco
 * MySQL 4.1.0 o posterior, o Microsoft SQL Server 2005 o posterior, o PostgreSQL 8.1 o posterior
@@ -36,18 +37,28 @@ El procedimiento de instalación puede ser consultado en la siguiente página: [
 ### **Recursos:**
 **Recursos Humanos:**
 * 12 Horas Hombre
+
 **Recursos físicos:**
 * 1 Computador hewlett packard 
 * Procesador AMD FX-8800P Radeon R7, 12 Compute core 2.1GHz
 * Memoria 12GB
 * Sistema operativo de 64 bits 
-### **Recursos de software:**
+
+**Recursos de software:**
 * Windows 10 Home Edition
 * Navegador Google Chrome Versión 61.0.3163.100 (Build oficial) (64 bits)
 * XAMP 7.0.8
 * PHP 7.0.8
 * MYSQL 5.0.12
 * LimeSurvey 3.0.0-RC obtenido de https://www.limesurvey.org/development-release 
+* ScreenToGif
+* NPM versión 5.0
+* WebdriverIO
+* Gherkin
+* CucumberIO
+
+### **Estrategia de pruebas**
+Considerando que la cantidad de casos de uso que presenta la aplicación aparentemente no es muy grande, se plantea realizar Pruebas de nivel de sistema del tipo E2E para verificar el correcto funcionamiento de las opciones ofrecidas por la aplicación. Estas pruebas se realizarán en un ambiente local debido a que en el presupuesto de pruebas no se encuentra incluido el recurso para adquirir un hosting y dominio sobre el cual publicar la aplicación.
 
 ### **Incidencias Identificadas:**
 **Incidencia 1:**
@@ -55,27 +66,39 @@ Cuando se ingresa a la opción de listar encuestas para ver las encuestas que se
 
 ![](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/LimeSurvey/redireccionamiento.gif)
 
-**Incidencia 2:
+***
+
+**Incidencia 2:**
 Cuando se hace click en el link del header para dirigirse al home de la página, alternadamente se dirige al home o a la página de crear encuestas. El comportamiento esperado es siempre dirigirse al home
 
 ![](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/LimeSurvey/header.gif)
 
-**Incidencia 3:
+***
+
+**Incidencia 3:**
 Estando en el dashboard de encuestas, al hacer click sobre el link de la “última encuesta vista” se dirige a la página de dicha encuesta, pero inmediatamente se redirecciona hacia la página de creación de encuestas.
 
 ![](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/LimeSurvey/ultima%20encuesta.gif)
 
-**Incidencia 4:
+***
+
+**Incidencia 4:**
 Cuando se diligencia la información de un grupo de preguntas y se pulsa el botón guardar grupo y agregar pregunta, no se redirecciona a la página de agregar preguntas, sino que en su lugar se crea un textbox con la dirección a la que debería ser redireccionado.
 
 ![](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/LimeSurvey/Crear%20grupo%20preguntas.gif)
 
-**Incidencia 5:
+***
+
+**Incidencia 5:**
 Cuando se intenta grabar una pregunta, no se presenta ningún mensaje de error, sin embargo, no se crea la pregunta. Si se pulsa el botón “save and new” Se crea un textbox en la parte de debajo de la página, con la dirección a la que se debería redireccionar en lugar de realizar el redireccionamiento
 
 ![](https://github.com/jarias915/miso4208/blob/master/Reporte%202%20Pruebas%20Cruzadas/LimeSurvey/Crear%20pregunta.gif)
 
+***
+
 Las incidencias identificadas son stopper para el proceso y no permiten continuar con la ejecución de pruebas ya que la información que está siendo ingresada en las distintas opciones de la página no son almacenadas en la base de datos, es decir, los botones de guardar no realizan ninguna acción y el constante redireccionamiento hacia la página de crear encuesta impiden la automatización ya que al dirigirse a un link y buscar los elementos necesarios para la ejecución del escenario, estos desaparecen redireccionándose hacia la página de creación de encuestas como se evidencia en las incidencias reportadas previamente.
+
+***
 
 ### **Android: Hometap**
 
