@@ -35,3 +35,23 @@ En esta semana estuvimos trabajando en los talleres del curso y evaluando su uso
 ## **Semana 9**
 
 En esta semana estuvimos trabajando en el sprint 2 de pruebas de las aplicaciones.
+
+## **Semana 10**
+
+En esta semana vimos en clase los temas relacionados con Chaos Monkey y en el taller relacionado con el Monkey Ad Hoc.
+
+## **Semana 11**
+
+En esta semana vimos en clase los temas relacionados con la medicion de la cobertura en las apps y con mutation testing, evaluamos la factibilidad de aplicar los conceptos a las aplicaciones bajo pruebas.
+
+## **Semana 12**
+
+En esta semana estuvimos trabajando en el sprint 2 de pruebas cruzadas de las aplicaciones y dejamos todo el registro en la wiki de github.
+
+## **Semana 13**
+
+En esta semana estuvimos trabajando en el sprint 2 de pruebas cruzadas de las aplicaciones y dejamos todo el registro en la wiki de github.
+
+## **Semana 14**
+
+En esta semana estuvimos trabajando en el taller de pruebas de Chaos Monkey con Amazon Web Services.
