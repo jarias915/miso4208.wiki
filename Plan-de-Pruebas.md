@@ -88,14 +88,14 @@ Pruebas mediante Webdriver.io y Gherkin.
 
 ### **Objetivo**
 
-Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas. Se van a realizar pruebas de sistema y pruebas de aceptacion en las aplicaciones moviles.
+Se tiene planeado revisar las herramientas vistas en clase y ver la posibilidad de que puedan ser usadas en las pruebas. Se van a realizar pruebas de sistema y pruebas de aceptacion en las aplicaciones moviles ampliando la cobertura de las pruebas.
 
 
 ### **Tipos de Pruebas**
 
 ### _**Aplicacion Web: Prestashop**_
 
-Pruebas mediante Webdriver.io y Gherkin.
+PENDIENTE COMPLETAR DAVID.
 
 ### _**Aplicacion Android: Runner Up**_
 
@@ -103,6 +103,8 @@ Pruebas mediante Webdriver.io y Gherkin.
 
 * Android Monkey.
 * Firebase.
+* Bitbar.
+* Monkey Ad hoc.
 
 **Pruebas de Aceptacion**
 
@@ -114,6 +116,8 @@ Pruebas mediante Webdriver.io y Gherkin.
 
 * Android Monkey.
 * Firebase.
+* Bitbar.
+* Monkey Ad hoc.
 
 **Pruebas de Aceptacion**
 
