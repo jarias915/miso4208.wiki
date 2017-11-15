@@ -50,8 +50,8 @@ En esta semana estuvimos trabajando en el sprint 2 de pruebas cruzadas de las ap
 
 ## **Semana 13**
 
-En esta semana estuvimos trabajando en el sprint 2 de pruebas cruzadas de las aplicaciones y dejamos todo el registro en la wiki de github.
+En esta semana estuvimos trabajando en el taller de pruebas de Chaos Monkey con Amazon Web Services.
 
 ## **Semana 14**
 
-En esta semana estuvimos trabajando en el taller de pruebas de Chaos Monkey con Amazon Web Services.
+En esta semana estuvimos trabajando en el reporte final de las aplicaciones bajo pruebas.
