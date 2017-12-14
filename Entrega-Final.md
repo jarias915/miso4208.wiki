@@ -4,6 +4,10 @@
 
 ## **Extension de Robotium**
 
+El proyecto de Robotium se puede encontrar en el siguiente link:
+
+[robo](https://github.com/robotiumtech/robotium)
+
 ***
 
 ### **App Android: MyApplication**
