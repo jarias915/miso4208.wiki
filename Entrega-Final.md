@@ -4,11 +4,28 @@
 
 ## **Extension de Robotium**
 
+
 Robotium es un framework de automatizacion de pruebas de Android que tiene soporte para aplicaciones nativas y para aplicaciones hibridas.
+
 
 El proyecto de Robotium se puede encontrar en el siguiente link:
 
+
 [Robotium](https://github.com/robotiumtech/robotium)
+
+
+La extension consistio en crear un nuevo metodo muy sencillo para la busqueda de texto dentro de la app de Android.
+
+
+![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumSoloModification.jpg)
+
+
+Despues se procedio a compilar de nuevo Robotium para generar el archivo .jar que se usara en la app de Android.
+
+
+
+![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumBuild.jpg)
+
 
 ***
 
@@ -33,8 +50,7 @@ Esta es una sencilla app de Android creada para poder ejecutar las pruebas instr
 ![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/AndroidAppUsingSoloNewFunction.jpg)
 
 
-![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumBuild.jpg)
 
 
-![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumSoloModification.jpg)
+
 
