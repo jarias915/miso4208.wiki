@@ -2,15 +2,7 @@
 
 ***
 
-## **Presentacion**
-
-La presentacion de este reporte se puede encontrar en el siguiente link:
-
-[Presentacion Reporte 3 - Final](https://github.com/jarias915/miso4208/blob/master/Reporte3/MISO4208-ReporteFinal.pdf)
-
-***
-
-## **Aplicaciones**
+## **Extension de Robotium**
 
 ***
 
