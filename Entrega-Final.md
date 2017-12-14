@@ -6,7 +6,7 @@
 
 El proyecto de Robotium se puede encontrar en el siguiente link:
 
-[robo](https://github.com/robotiumtech/robotium)
+[Robotium](https://github.com/robotiumtech/robotium)
 
 ***
 
