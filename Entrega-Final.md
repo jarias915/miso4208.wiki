@@ -26,14 +26,3 @@ APK: https://f-droid.org/packages/org.totschnig.myexpenses/
 * Firebase test lab.
 * Bitbar.
 * Monkey Ad Hoc.
-
-
-**Reportes de Ejecucion**
-
-Para cada una de las herramientas usadas se dejaron las evidencias y trazas en el repositorio de github en los links a continuacion:
-
-* [Bitbar](https://github.com/jarias915/miso4208/tree/master/Reporte3/MyExpenses/Bitbar) 
-* [Calabash](https://github.com/jarias915/miso4208/tree/master/Reporte3/MyExpenses/Calabash)
-* [Firebase](https://github.com/jarias915/miso4208/tree/master/Reporte3/MyExpenses/Firebase)
-* [Monkey Ad Hoc](https://github.com/jarias915/miso4208/tree/master/Reporte3/MyExpenses/Monkey%20Adhoc)
-* [Monkey](https://github.com/jarias915/miso4208/tree/master/Reporte3/MyExpenses/Monkey)
