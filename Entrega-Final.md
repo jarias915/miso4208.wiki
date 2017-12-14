@@ -4,6 +4,8 @@
 
 ## **Extension de Robotium**
 
+Robotium es un framework de automatizacion de pruebas de Android que tiene soporte para aplicaciones nativas y para aplicaciones hibridas.
+
 El proyecto de Robotium se puede encontrar en el siguiente link:
 
 [Robotium](https://github.com/robotiumtech/robotium)
