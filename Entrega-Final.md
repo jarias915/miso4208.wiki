@@ -31,10 +31,17 @@ Despues se procedio a compilar de nuevo Robotium para generar el archivo .jar qu
 
 ### **App Android: MyApplication**
 
+
 Esta es una sencilla app de Android creada para poder ejecutar las pruebas instrumentadas usando Robotium y usando la nueva funcion creada dentro de Robotium.
 
 
+Con el nuevo archivo .jar de Robotium se procede a agregarlo dentro de la app de Android en el folder Lib para poder hacer uso de esta libreria en el proyecto.
+
+
 ![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/AndroidAppUsingSoloJar.jpg)
+
+
+Ya con la libreria importada dentro del proyecto se procede a modificar el codigo de la prueba instrumentada para hacer uso de la nueva funcion de la libreria Solo de Robotium.
 
 
 ![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/AndroidAppUsingSoloNewFunction.jpg)
