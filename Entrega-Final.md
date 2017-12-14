@@ -20,7 +20,7 @@ La extension consistio en crear un nuevo metodo muy sencillo para la busqueda de
 ![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumSoloModification.jpg)
 
 
-Despues se procedio a compilar de nuevo Robotium para generar el archivo .jar que se usara en la app de Android.
+Despues se procedio a compilar de nuevo Robotium para generar el archivo .jar que se usara en la app de Android. Se usa el comando maven install para poder generar el .jar.
 
 
 
@@ -28,6 +28,7 @@ Despues se procedio a compilar de nuevo Robotium para generar el archivo .jar qu
 
 
 ***
+
 
 ### **App Android: MyApplication**
 
@@ -47,6 +48,9 @@ Ya con la libreria importada dentro del proyecto se procede a modificar el codig
 ![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/AndroidAppUsingSoloNewFunction.jpg)
 
 
+***
+
+
 ### **Herramientas Utilizadas**
 
 
@@ -56,14 +60,26 @@ Ya con la libreria importada dentro del proyecto se procede a modificar el codig
 * Maven.
 
 
+***
+
+
 ### **Repositorios**
 
 
-[app1](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/MyApplication(Part1).zip)
+Para la app de Android se pueden descargar de los siguientes links (por motivos de espacio toco subir 3 archivos, todos se deben descomprimir en el mismo folder):
 
-[app2](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/MyApplication(Part2).zip)
 
-[app3](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/MyApplication(Part3).zip)
+[app Android parte 1](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/MyApplication(Part1).zip)
 
-[robo](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/robotium-master-Modified.zip)
+
+[app Android parte 2](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/MyApplication(Part2).zip)
+
+
+[app Android parte 3](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/MyApplication(Part3).zip)
+
+
+El repositorio del proyecto de Robotium con la modificacion hecha se encuentra en el siguiente repositorio:
+
+
+[Extension Robotium](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/robotium-master-Modified.zip)
 
