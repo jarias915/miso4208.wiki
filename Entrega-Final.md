@@ -19,3 +19,16 @@ Esta es una sencilla app de Android creada para poder ejecutar las pruebas instr
 * IntelliJ IDEA para la modificacion del proyecto de Robotium.
 * Maven.
 
+
+
+![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/AndroidAppUsingSoloJar.jpg)
+
+
+![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/AndroidAppUsingSoloNewFunction.jpg)
+
+
+![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumBuild.jpg)
+
+
+![img](https://github.com/jarias915/miso4208/blob/master/Entrega%20Final/Robotium%20Extension/RobotiumSoloModification.jpg)
+
