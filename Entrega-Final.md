@@ -15,7 +15,7 @@ Esta es una sencilla app de Android creada para poder ejecutar las pruebas instr
 
 
 * Android Studio IDE para la ejecucion de la app y para la ejecucion de las pruebas.
-* Calabash.
-* Firebase test lab.
-* Bitbar.
-* Monkey Ad Hoc.
+* Android Emulator.
+* IntelliJ IDEA para la modificacion del proyecto de Robotium.
+* Maven.
+
